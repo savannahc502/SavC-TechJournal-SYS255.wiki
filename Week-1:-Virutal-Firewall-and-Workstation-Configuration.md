@@ -19,11 +19,16 @@ Deliverables PDF:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/48af3901-b86f-4991-b5f8-0d2ca8d71b4a)
 
-* The next step is to configure and assign the two interfaces that were just cabled. Turn on the Firewall (under "Actions") and launch the web console. After some loading, it should look like the image below. Follow the prompts for **Option 2**, assigning the WAN Interface name to "em0" and the Lan Interface to "em1." 
+* The next step is to configure and assign the two interfaces that were just cabled. Turn on the Firewall (under "Actions") and launch the web console. After some loading, it should look like the image below. 
+> Follow the prompts for **Option 1**, assigning the WAN Interface name to "em0" and the Lan Interface to "em1." Say no to assigning VLANS. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/988e2c2d-bbb6-463f-8f7e-6c554b442583)
 
-* The next step is to assign IP addresses to the interfaces. 
+* The next step is to assign IP addresses to the interfaces. Using **Option 2**, proceed with configuring the IPv4 address for WAN. Say no to using DHCP (we are instead manually assigning IPs). For the WAN we used the assigned IP Addresses given to us by the professor, mine being 10.0.17.103/24. The _**upstream gateway**_ is 10.0.17.2, which will also be the IPv4 name server. No need to configure IPv6 right now, and say no to HTTP (we will be using HTTPS). 
+* Follow the same steps for the LAN, this time assigning 10.0.5.2/24. There is no upstream gateway. At the end it should look like the image below:
+ 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ae25321b-dcd3-4ade-8c5c-39a28ac602b2)
+
 
 
 ***
