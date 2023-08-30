@@ -7,5 +7,21 @@ The image below, from the lab, shows the basic architecture of what we will be a
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b8a79c21-2d2d-419c-aea3-7ce2aaf0a7b4)
 
+***
+
 # Procedure of Lab-01 | Environment Setup
 
+Deliverables PDF: 
+
+* The link for entering the VSphere Cyber Local is https://vcenter02.cyber.local. You will need Champlain Credentials to login. 
+* Click through all the drop-downs and enter the firewall interface. There is an edit icon to the right of the VM's name. In the Virtual Hardware settings, you will have to click "Add New Device" and add a new Network Adapter. From there, the first Network adapter can be allocated to the WAN and the second Network adapter to the LAN. It should now appear like the image below. 
+> This is the virtual way of cabling the separate networks. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/48af3901-b86f-4991-b5f8-0d2ca8d71b4a)
+
+* The next step is to configure and assign the two interfaces that were just cabled. 
+
+***
+# Imporant Things to Note:
+
+* Configuring the firewall (in this case, PfSense) is important because it acts as the gateway, in the sense that it provides routing services between my LAN and the class's WAN. 
