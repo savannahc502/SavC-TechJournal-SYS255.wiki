@@ -39,9 +39,13 @@ Deliverables PDF:
 > Remember to change the password settings to "password never expires."  
 > In the properties of that new user, make the user a member of "users". Write "administrators" in the box that appears. After saving, log in and out again as the new admin user. 
 
-* 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/eae2c174-dd1a-4be7-ae32-b8218abb8f82)
+> New commands: _whoami_ and _hostname_
+
+* Next is to manually configure the IPv4 settings on the workstation. Left off at 2:14 part 2
 
 ***
-# Imporant Things to Note:
+# Imporant Things to Note & TroubleShooting:
 
 * Configuring the firewall (in this case, PfSense) is important because it acts as the gateway, in the sense that it provides routing services between my LAN and the class's WAN. 
+* Using the link https://www.tp-link.com/us/support/faq/919/, I was able to find how to configure the IPv4 settings on my Windows 10 workstation (since those steps were not provided in the lab). The procedure is noted above. 
