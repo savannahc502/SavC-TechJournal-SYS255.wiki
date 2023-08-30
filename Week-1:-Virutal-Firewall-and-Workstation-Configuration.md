@@ -25,11 +25,21 @@ Deliverables PDF:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/988e2c2d-bbb6-463f-8f7e-6c554b442583)
 
 * The next step is to assign IP addresses to the interfaces. Using **Option 2**, proceed with configuring the IPv4 address for WAN. Say no to using DHCP (we are instead manually assigning IPs). For the WAN we used the assigned IP Addresses given to us by the professor, mine being 10.0.17.103/24. The _**upstream gateway**_ is 10.0.17.2, which will also be the IPv4 name server. No need to configure IPv6 right now, and say no to HTTP (we will be using HTTPS). 
-* Follow the same steps for the LAN, this time assigning 10.0.5.2/24. There is no upstream gateway. At the end it should look like the image below:
+* Follow the same steps for the LAN, this time assigning 10.0.5.2/24. There is no upstream gateway. At the end, it should look like the image below:
  
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ae25321b-dcd3-4ade-8c5c-39a28ac602b2)
 
+* Now it's time to move onto the Workstation. First, change the settings to have the Network Adapter on the LAN, as depicted below. 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8e297866-7722-4600-8808-3b73ea0df5a2)
+
+* After turning on the workstation and launching the web console, go to the settings and change the PC name. It was changed to wks01-savannnah in this instance. The next step is to add a new local admin user (other than champuser). 
+* Go to lusrmgr.msc to open the Account System Settings. In the users folder, I added a new user named savannah.ciak-loc. 
+> The -loc notation lets me know that this is the local administrator's account.
+> Remember to change the password settings to "password never expires."  
+> In the properties of that new user, make the user a member of "users". Write "administrators" in the box that appears. After saving, log in and out again as the new admin user. 
+
+* 
 
 ***
 # Imporant Things to Note:
