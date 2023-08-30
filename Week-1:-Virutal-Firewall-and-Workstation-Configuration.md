@@ -19,7 +19,12 @@ Deliverables PDF:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/48af3901-b86f-4991-b5f8-0d2ca8d71b4a)
 
-* The next step is to configure and assign the two interfaces that were just cabled. 
+* The next step is to configure and assign the two interfaces that were just cabled. Turn on the Firewall (under "Actions") and launch the web console. After some loading, it should look like the image below. Follow the prompts for **Option 2**, assigning the WAN Interface name to "em0" and the Lan Interface to "em1." 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/988e2c2d-bbb6-463f-8f7e-6c554b442583)
+
+* The next step is to assign IP addresses to the interfaces. 
+
 
 ***
 # Imporant Things to Note:
