@@ -65,9 +65,11 @@ Deliverables PDF:
 ***
 # Imporant Things to Note & Troubleshooting:
 
+* Before configuration, make sure that the network adapters' Mac Addresses match between the workstation/client and the firewall
 * Configuring the firewall (in this case, PfSense) is important because it acts as the gateway, in the sense that it provides routing services between my LAN and the class's WAN. 
+* Needs a local admin to do proper setup
 * Using the link https://www.tp-link.com/us/support/faq/919/, I was able to find how to configure the IPv4 settings on my Windows 10 workstation (since those steps were not provided in the lab). The procedure is noted above. 
-* Remember during PfSense Setup to give the hostname and domain actual names!! 
+* Remember during PfSense Setup to give the hostname and domain actual names!! No defaults
 * Why did we set the Primary DNS Server to Google (8.8.8.8)? 
 
 ***
