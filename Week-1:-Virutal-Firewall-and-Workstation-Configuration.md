@@ -14,7 +14,9 @@ The image below, from the lab, shows the basic architecture of what we will be a
 Deliverables PDF: 
 
 * The link for entering the VSphere Cyber Local is https://vcenter02.cyber.local. You will need Champlain Credentials to login. 
-* Click through all the drop-downs and enter the firewall interface. There is an edit icon to the right of the VM's name. In the Virtual Hardware settings, you will have to click "Add New Device" and add a new Network Adapter. From there, the first Network adapter can be allocated to the WAN and the second Network adapter to the LAN. It should now appear like the image below. 
+* Click through all the drop-downs and enter the firewall interface. There is an edit icon to the right of the VM's name. 
+* Add New Device > New Network Adapter. 
+> From there, the first Network adapter can be allocated to the WAN and the second Network adapter to the LAN. It should now appear like the image below. 
 > This is the virtual way of cabling the separate networks. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/48af3901-b86f-4991-b5f8-0d2ca8d71b4a)
@@ -34,18 +36,36 @@ Deliverables PDF:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8e297866-7722-4600-8808-3b73ea0df5a2)
 
 * After turning on the workstation and launching the web console, go to the settings and change the PC name. It was changed to wks01-savannnah in this instance. The next step is to add a new local admin user (other than champuser). 
-* Go to lusrmgr.msc to open the Account System Settings. In the users folder, I added a new user named savannah.ciak-loc. 
+* lusrmgr.msc (Account System Settings) > Users > Add New User (savannah.ciak-loc) > Password Never Expires
 > The -loc notation lets me know that this is the local administrator's account.
-> Remember to change the password settings to "password never expires."  
-> In the properties of that new user, make the user a member of "users". Write "administrators" in the box that appears. After saving, log in and out again as the new admin user. 
+* In the properties of that new user, make the user a member of "users". Write "administrators" in the box that appears. After saving, log in and out again as the new admin user. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/eae2c174-dd1a-4be7-ae32-b8218abb8f82)
 > New commands: _whoami_ and _hostname_
 
-* Next is to manually configure the IPv4 settings on the workstation. Left off at 2:14 part 2
+* Next is to manually configure the IPv4 settings on the workstation. 
+* Control Panel > Network and Internet > Network and Sharing Center.
+* Ethernet 0 Properties > IPv4 Properties > Internet Protocol Version 4
+* Manually enter the IP addresses. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/82e72fb5-548b-4460-a016-b4ba3ed2aaad)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/92e7c6d2-b00f-489a-b2c0-bf7560b02d7a)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/a984dc4e-a065-45fb-afe3-a7c693f7e5b9)
+
+* Next we have to adjust the firewall settings from the workstation's browser to edit its settings to allow the workstation to properly connect. 
+* Navigate to fw01's LAN IP Address (10.0.5.2) > Login to PfSense (Passwords on Canvas)
+* Hostname (fw1-savannah) > Domain (savannah.local) > Primary DNS Sever (8.8.8.8)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ec03f0ec-54a0-4aef-8304-6797945f6811)
+
+* RFC1918 Networks:  Uncheck "Block private networks from entering via WAN" 
 
 ***
-# Imporant Things to Note & TroubleShooting:
+# Imporant Things to Note & Troubleshooting:
 
 * Configuring the firewall (in this case, PfSense) is important because it acts as the gateway, in the sense that it provides routing services between my LAN and the class's WAN. 
 * Using the link https://www.tp-link.com/us/support/faq/919/, I was able to find how to configure the IPv4 settings on my Windows 10 workstation (since those steps were not provided in the lab). The procedure is noted above. 
+* Remember during PfSense Setup to give the hostname and domain actual names!! 
+* Why did we set the Primary DNS Server to Google (8.8.8.8)? 
