@@ -69,3 +69,8 @@ Deliverables PDF:
 * Using the link https://www.tp-link.com/us/support/faq/919/, I was able to find how to configure the IPv4 settings on my Windows 10 workstation (since those steps were not provided in the lab). The procedure is noted above. 
 * Remember during PfSense Setup to give the hostname and domain actual names!! 
 * Why did we set the Primary DNS Server to Google (8.8.8.8)? 
+
+***
+# New Tech Terms and Unfamiliar Steps
+
+
