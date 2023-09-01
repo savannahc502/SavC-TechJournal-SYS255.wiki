@@ -14,6 +14,7 @@ The image below, from the lab, shows the basic architecture of what we will be a
 Deliverables PDF: 
 
 * The link for entering the VSphere Cyber Local is https://vcenter02.cyber.local. You will need Champlain Credentials to login. 
+> https://viewportal.champlain.edu/?includeNativeClientLaunch=true
 * Click through all the drop-downs and enter the firewall interface. There is an edit icon to the right of the VM's name. 
 * Add New Device > New Network Adapter. 
 > From there, the first Network adapter can be allocated to the WAN and the second Network adapter to the LAN. It should now appear like the image below. 
