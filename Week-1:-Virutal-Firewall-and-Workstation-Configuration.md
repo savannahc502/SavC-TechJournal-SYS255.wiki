@@ -76,4 +76,7 @@ Deliverables PDF:
 ***
 # New Tech Terms and Unfamiliar Steps
 
-
+1. When setting up the network adapters, I was unfamiliar with the terminology “em0” and “em1.” After some Googling, I’ve come to the conclusion that they are “internal interfaces” that need to be told what they are supposed to connect to. In the context of the lab, the WAN was configured through em0 and the LAN with em1. After that, the internal interfaces need to know what IP address they will be operating as in order to properly communicate. 
+> https://supportportal.juniper.net/s/article/MX-Internal-interfaces-em0-and-em1-on-MX240-MX480-MX960-explained?language=en_US 
+1. Before this lab I had not manually edited a workstation’s IP address. Using the link https://www.tp-link.com/us/support/faq/919/, I was able to find how to configure the IPv4 settings on my Windows 10 workstation (since those steps were not provided in the lab) using the Control Panel. The procedure is noted in my GitHub Procedure.
+1. I was unfamiliar with PfSense before this lab. After exploring the https://www.pfsense.org/ website, I discovered that it is an open source firewall/router service. In the lab, this is what the firewall VM uses. On our workstation VM, we were using the web based interface to adjust the settings of our PfSense firewall. I had to redo some of my settings on the interface when I was first becoming adjusted to the platform, but it’s designed to be user friendly. 
