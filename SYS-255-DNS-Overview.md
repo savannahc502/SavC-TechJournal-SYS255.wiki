@@ -18,7 +18,9 @@ _**Authoritative & Non-Authoritative DNS Name Servers**_
 Type | Description
 -- | --
 Authoritative | This type of name server holds the record for a domain. It decides which records are being used.
-Non-authoritative | This  is also known as a caching name server. It provides answer to questions  to clients. So your computer might ask this type of server for the IP  address of www.leaseweb.com. The caching name server then asks the name server for .com where leaseweb.com it's name server is. It gets a reply, and then asks the name servers of www.leaseweb.com. The image below explains the inner working of the system
+Non-authoritative | This  is also known as a caching name server. It provides answer to questions  to clients. So your computer might ask this type of server for the IP  address of www.leaseweb.com. The caching name server then asks the name server for .com where leaseweb.com it's name server is. It gets a reply, and then asks the name servers of www.leaseweb.com. 
+
+`Text in this Section From https://kb.leaseweb.com/products/hosting/domain-name/domain-name-system-dns`
 
 
 _**Further Resources**_
