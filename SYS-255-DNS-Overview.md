@@ -1,15 +1,18 @@
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/bf1af937-e0de-4b21-b8d1-4a0ea90afc6b)
 `Image created by @hsanokklis`
 
-Video from Lab: https://youtu.be/72snZctFFtA?feature=shared 
-
-Informative Website: https://kb.leaseweb.com/products/hosting/domain-name/domain-name-system-dns
+_**Notes**_:
 
 * DNS translates `the hostnames into IP addresses`. It is the phonebook of the internet. 
 * `The root` is an invisible dot at the end of every fully qualified domain name.
 * When the operating system does not know the IP address for a hostname (ex. www.champlain.edu), it goes to the `Resolving Name Server`, which knows the `root name servers`.
 * If the root name server doesn't know the hostname, it will provide the `COM Top-Level Domain Server` address. 
 * If the Top-Level Domain server doesn't know the hostname, it will provide the address for the `authoritative name servers`. These servers are fed information from the registrar, which is in charge of recording the address of a domain's name. 
-> 
+> The Root --> Hostname --> OS Cache --> Resolving Name Server --> Root Name Server --> Top Level Domain Server --> Domain Registrar --> Authoritative Name Server
 
-Authoritative & Non-Authoritative DNS Name Servers
+_**Authoritative & Non-Authoritative DNS Name Servers**_
+
+_**Further Resources**_
+
+* Video from Lab: https://youtu.be/72snZctFFtA?feature=shared 
+* Informative Website: https://kb.leaseweb.com/products/hosting/domain-name/domain-name-system-dns
