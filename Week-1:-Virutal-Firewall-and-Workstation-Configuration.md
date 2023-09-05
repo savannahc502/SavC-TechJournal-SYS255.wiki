@@ -64,7 +64,7 @@ Deliverables PDF: [Ciak Deliverables _ Lab 01 _ Environment Setup _ SYS255.pdf](
 * RFC1918 Networks:  Uncheck "Block private networks from entering via WAN" 
 
 ***
-# Imporant Things to Note & Troubleshooting:
+# Important Things to Note & Troubleshooting:
 
 * Before configuration, make sure that the network adapters' Mac Addresses match between the workstation/client and the firewall
 * Configuring the firewall (in this case, PfSense) is important because it acts as the gateway, in the sense that it provides routing services between my LAN and the class's WAN. 
