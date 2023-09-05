@@ -16,9 +16,10 @@ Domain
 Object
 * a data field that has unique attributes and behavior
 
-DNS- Domain Name system
+DNS- Domain Name system 
 * name resolution, putting an IP address to a name
 * example: contacts in ur phone, know the name not the number
+> https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DNS-Overview
 
 DNS records
 * A record - Name to IP address (95% of all your browsing is A record)
