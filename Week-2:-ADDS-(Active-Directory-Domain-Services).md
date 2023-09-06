@@ -26,7 +26,7 @@ _**Host and Network Configuration**_
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8157bf92-428a-40fe-a460-63f2ee996ae1) 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/025c13a6-ea45-4867-97a1-f8aebd30cb2c)
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/cc62cf5a-5f8e-484c-afab-6550a4d0e215)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c05356b7-cbf6-401e-8da4-bf1adcd99dbf)
 
 `Important Reminders:`
 > Make sure to `change the name` of the workstation to ad01-savannah before configuration so it isn't forgotten later!
@@ -37,11 +37,48 @@ Find the server manager to begin configuration changes. You can also use the eth
 * Control Panel > Network and Internet > `Network and Sharing Center`.
 * Ethernet 0 Properties > IPv4 Properties > Internet Protocol Version 4
 * Manually enter the IP addresses, as shown above. 
-* `ad01-savannah was set to the IP 10.0.0.5`, `gateway and DNS are the fw01 of 10.0.5.2`
+* `ad01-savannah was set to the IP 10.0.5.5`, `gateway and DNS are the fw01 of 10.0.5.2`
 * Start the reboot. 
 
+_**Check Networking**_
 
+Use the `ping` and `whoami` commands in PowerShell to check that the hostname and connectivity are all set.
 
+_**Installing the ADDS Role on the Workstation**_
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ad0a5666-967a-4aa0-9264-52b7011ab08b)
+
+* Open Server Manager, go to the Manage tab in the top right corner, and select "add roles and features."
+* Select "Active Directory Domain Services" (ADDS) in the features section (other defaults are fine). 
+* The pop-up above will appear. Click Add Features. 
+* Continue to the confirmation page and click "restart the destination server automatically if required. 
+* The installation and subsequent restart will occur. 
+
+_**Promotion to Domain Controller**_
+
+The server ad01-savannah needs to be set to be the primary domain controller for the savannah.local domain.
+> Make sure hostname is set before this step!
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5a32d989-f0c6-4a34-82c1-d77c5621aba2)
+
+* Click on the promotion hyperlink as shown in the image above. The pop-up below will appear. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/54104fdb-9ce6-4b96-8854-c546ffec2bb6)
+
+* Click on `"Add a new forest"` and name the root domain name as `savannah.local`
+* Set the DSRM password and remember it. Continue with other default settings. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/2a5b7367-0a6b-4995-bc8a-90e1403e97a4)
+
+> The error above will appear due to the explanation below: 
+
+"Because we gave our environment a .local top level domain(TLD), an error is indicated during installation. Valid top level domains are domains like .com, .gov, .edu, .net. Because this is an internal domain, we will leave it as is. The naming of local domains is the subject of many debates among systems administrators" (Joe Eastman Champlain College Lab). 
+
+* After the reboot, `you will log in as the Domain Administrator (SAVANNAH\Administrator) instead of the Local Administrator`.
+
+_**DNS and DNS Record Setup**_
+
+21:11, page 8 of intructions
 
 ***
 # Important Things to Note & Troubleshooting:
