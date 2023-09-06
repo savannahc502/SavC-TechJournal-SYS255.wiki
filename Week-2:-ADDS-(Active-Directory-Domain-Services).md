@@ -12,16 +12,25 @@ that provides domain name and active directory services for the 10.0.5.0/24 netw
 
 Deliverables PDF:
 
+_**Hardware Setup**_
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/54d6542c-2e84-42a7-8541-7401784c7023)
 
 First, go into the settings of the ADS and connect the network adapter to the LAN as shown above. Then, turn on the machine and change the administrator password when prompted. 
 
 _**Host and Network Configuration**_
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8157bf92-428a-40fe-a460-63f2ee996ae1)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8157bf92-428a-40fe-a460-63f2ee996ae1) 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/025c13a6-ea45-4867-97a1-f8aebd30cb2c)
 
-Find the server manager to begin configuration changes. You can also use the ethernet adapter options for IPv4 properties via the network icon on
-the bottom-right in the taskbar.
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/cc62cf5a-5f8e-484c-afab-6550a4d0e215)
+
+
+Find the server manager to begin configuration changes. You can also use the ethernet adapter options for IPv4 properties via the network icon on the bottom right in the taskbar.
+* Control Panel > Network and Internet > `Network and Sharing Center`.
+* Ethernet 0 Properties > IPv4 Properties > Internet Protocol Version 4
+* Manually enter the IP addresses, as shown above. 
+* `ad01-savannah was set to the IP 10.0.0.5`
 
 ***
 # Important Things to Note & Troubleshooting:
