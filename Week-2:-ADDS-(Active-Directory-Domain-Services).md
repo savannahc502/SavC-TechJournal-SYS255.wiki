@@ -72,7 +72,7 @@ The server ad01-savannah needs to be set to be the primary domain controller for
 
 > The error above will appear due to the explanation below: 
 
-"Because we gave our environment a .local top level domain(TLD), an error is indicated during installation. Valid top level domains are domains like .com, .gov, .edu, .net. Because this is an internal domain, we will leave it as is. The naming of local domains is the subject of many debates among systems administrators" (Joe Eastman Champlain College Lab). 
+"Because we gave our environment a .local top-level domain(TLD), an error is indicated during installation. Valid top-level domains are domains like .com, .gov, .edu, .net. Because this is an internal domain, we will leave it as is. The naming of local domains is the subject of many debates among systems administrators" (Joe Eastman Champlain College Lab). 
 
 * After the reboot, `you will log in as the Domain Administrator (SAVANNAH\Administrator) instead of the Local Administrator`.
 
@@ -111,6 +111,26 @@ Now we need to add a named domain admin account and a named non-privileged domai
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/88931a52-acdc-4ca3-82b2-063085581fb8)
 * AD DS --> Right Click AD01 --> Active Directory Users and Computers --> User's Folder --> Right Click New --> User
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/2c02322b-c273-4ec1-bf87-14db348fa2bb)
+* Fill out the information above. `Use -adm to make the admin status obvious`. 
+* `Uncheck user must change password` when setting up the user password. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/63517740-9512-4d27-b170-e1dc5f05d02b)
+* `Right-click on the user name --> Add to a group`
+* In the type-in box, write `Domain Admins and click check names`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/078ede13-fdc2-41f2-9b7f-495280cdcd65)
+
+* Do the same process for a non-privileged account, but skip adding to the domain admins group. 
+> From now on use the AD logins for enterprise configurations
+
+_**Preparing wks01 to join yourname.local**_
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1f90a14c-e62c-4b14-af38-45ed7d811ee8)
+* Change the preferred DNS server for wk01-savannah to 10.0.5.5 (the ad01-savannah) since the reverse lookup is all set. 
+* Control Panel > Network and Internet > `Network and Sharing Center`.
+* Ethernet 0 Properties > IPv4 Properties > Internet Protocol Version 4
 
 ***
 # Important Things to Note & Troubleshooting:
