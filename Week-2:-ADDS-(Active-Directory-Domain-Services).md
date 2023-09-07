@@ -78,7 +78,39 @@ The server ad01-savannah needs to be set to be the primary domain controller for
 
 _**DNS and DNS Record Setup**_
 
-21:11, page 8 of intructions
+"After installation and a lengthy reboot, you will find that your ad01 server's network configuration has changed somewhat. Your DNS server now points to 127.0.0.1 (which is the local loopback adapter for ad01, i.e. it’s pointing back to itself), and DNS queries not handled locally are forwarded to fw01 which will in turn forward to its DNS Server" (Joe Eastman Champlain College Lab). 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/a4dbb251-b8b1-4733-ba8e-d544f71ee118)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/33873898-559c-447f-be75-cae99542836c)
+
+Pull Up DNS Manager from the Server Manager Application, as shown above. 
+* `Server Manager --> DNS --> DNS Manager --> Expand Reverse Lookup Zones --> Right Click "New Zone"`
+> We must do the reverse lookup first because we cannot get a hostname by IP address until we can get an IP address by hostname. 
+* Use the defaults and add a Network ID for 10.0.5
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/a198eab7-0add-453f-a5ed-b19a10b119a9)
+
+> This will create a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network. 
+
+* Next, find and expand the `forward lookup zone --> Right-click savannah.local --> New Host (A or AAAA) --> Add fw01 information --> Create associated pointer (PTR) record --> add host` as seen below.
+> Entry for ad01.savannah should already be there
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/abdf3ba2-f8ff-4638-94df-97ed43784ac7)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/97eb54f1-5ef6-4b59-a412-d85dec71f09c)
+
+* The reverse DNS entry for fw01 and ad01 should be in the 5.0.10 reverse lookup zone, refresh if need be. It should appear as below. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/6bcb31f5-2ffb-4938-bca2-0fcc9d262a4b)
+
+**_Create Named Domain Users on ad01_**
+
+Now we need to add a named domain admin account and a named non-privileged domain user account. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ad14c3a2-7b83-419f-a771-70abc9befc88)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/88931a52-acdc-4ca3-82b2-063085581fb8)
+* AD DS --> Right Click AD01 --> Active Directory Users and Computers --> User's Folder --> Right Click New --> User
 
 ***
 # Important Things to Note & Troubleshooting:
