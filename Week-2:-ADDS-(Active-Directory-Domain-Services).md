@@ -132,6 +132,15 @@ _**Preparing wks01 to join yourname.local**_
 * Control Panel > Network and Internet > `Network and Sharing Center`.
 * Ethernet 0 Properties > IPv4 Properties > Internet Protocol Version 4
 
+_**Joining wk01 to the new domain**_
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5a1deb94-be2a-42ae-98c7-c33af26275fc)
+* `Control Panel > System and Security > System > Change Settings > Change (for name or domain) > Click Domain > Write "savannah"`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/a4f66da6-4dc1-4ed8-aa84-83fb4acaba47)
+* When prompted for "name and password of an account with permission to join the domain," use the admin account just created on ad01. 
+* Restart, all set. Move on to deliverables. 
+
 ***
 # Important Things to Note & Troubleshooting:
 
