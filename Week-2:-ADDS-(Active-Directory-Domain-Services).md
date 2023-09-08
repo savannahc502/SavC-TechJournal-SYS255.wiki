@@ -10,7 +10,7 @@ that provides domain name and active directory services for the 10.0.5.0/24 netw
 
 # Procedure of Lab-02 | Server 2019, ADDS and DNS
 
-Deliverables PDF: [Ciak Deliverables Lab 02 Server 2019, ADDS and DNS SYS255.pdf](https://github.com/savannahc502/SavC-TechJournal-SYS255/files/12554975/Ciak.Deliverables.Lab.02.Server.2019.ADDS.and.DNS.SYS255.pdf)
+Deliverables PDF: [Ciak Deliverables Lab 02 Server 2019, ADDS and DNS SYS255-1.pdf](https://github.com/savannahc502/SavC-TechJournal-SYS255/files/12555014/Ciak.Deliverables.Lab.02.Server.2019.ADDS.and.DNS.SYS255-1.pdf)
 
 _**Hardware Setup**_
 
