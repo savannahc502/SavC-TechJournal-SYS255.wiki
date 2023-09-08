@@ -155,6 +155,7 @@ _**Joining wk01 to the new domain**_
 * **Active Directory**: An internal DNS zone that is only accessible within the domain. It allows administrators of a domain to control network permissions, resources, and devices. The Active Directory is often used for its Domain Services, which is where the ADDS comes from. This local stores directory information and controls how a given user can access domain resources. This tends to work with the DNS. 
 * **DNS**: DNS stands for Domain Name System, which is like a phonebook of IP addresses and names. Users of the internet will use domain names, like google.com or the hostname of a device (workstation01). Computers and web browsers use IP addresses. The DNS allows for input of a name, and converts it into an IP address by accessing a series of servers. 
 > There's a DNS Recursor, Root Nameserver, TLD Nameserver, and Authoritative Name Server. 
+
 > More detailed notes on the DNS functions can be found at my GitHub Page: https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DNS-Overview
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b2d63138-cd79-4245-a5d1-180ebc1e3511)
