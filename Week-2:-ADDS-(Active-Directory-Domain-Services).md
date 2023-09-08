@@ -151,11 +151,25 @@ _**Joining wk01 to the new domain**_
 ***
 # New Tech Terms and Unfamiliar Steps
 
-* **Foward Lookup vs. Reverse Lookup**: 
-* **Active Directory**: 
-* **DNS**: 
+* **Foward Lookup vs. Reverse Lookup**: These are two different functions of DNS services. The forward lookup Zone "maps a domain with the IP addresses", whereas the Reverse Lookup Zone "maps an IP address to its domain [name] records." The Foward Lookup requires a name input that it converts into the IP address, and the Reverse Lookup zone converts an IP address to a name. Both must be working and setup for a DNS to work properly. 
+* **Active Directory**: An internal DNS zone that is only accessible within the domain. It allows administrators of a domain to control network permissions, resources, and devices. The Active Directory is often used for its Domain Services, which is where the ADDS comes from. This local stores directory information and controls how a given user can access domain resources. This tends to work with the DNS. 
+* **DNS**: DNS stands for Domain Name System, which is like a phonebook of IP addresses and names. Users of the internet will use domain names, like google.com or the hostname of a device (workstation01). Computers and web browsers use IP addresses. The DNS allows for input of a name, and converts it into an IP address by accessing a series of servers. 
+> There's a DNS Recursor, Root Nameserver, TLD Nameserver, and Authoritative Name Server. 
+> More detailed notes on the DNS functions can be found at my GitHub Page: https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DNS-Overview
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b2d63138-cd79-4245-a5d1-180ebc1e3511)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/3b391842-977a-4955-80a8-66ea393176e3)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/239d8707-8c40-4d53-9d69-bde70c190fdd)
+
 
 **References:**
 * DNS: https://www.cloudflare.com/learning/dns/what-is-dns/ 
 * ADDS: https://www.techtarget.com/searchwindowsserver/definition/Active-Directory
 * DNS Lookup: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both
+
+_**Further Resources**_
+* Video from DNS Lab: https://youtu.be/72snZctFFtA?feature=shared 
+* Informative Website: https://kb.leaseweb.com/products/hosting/domain-name/domain-name-system-dns
+* Informative Website: https://www.cloudflare.com/learning/dns/what-is-dns/
