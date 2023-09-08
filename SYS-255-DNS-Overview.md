@@ -22,6 +22,9 @@ Non-authoritative/Recursive/Revolving | This  is also known as a caching name se
 
 `Text in this Section From https://kb.leaseweb.com/products/hosting/domain-name/domain-name-system-dns`
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5ccd3424-475c-413b-919b-cbd1c30af824)
+`Image From https://www.cloudflare.com/learning/dns/what-is-dns/`
+
 
 _**Further Resources**_
 
