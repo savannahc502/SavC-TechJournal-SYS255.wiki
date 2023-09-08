@@ -143,6 +143,19 @@ _**Joining wk01 to the new domain**_
 
 ***
 # Important Things to Note & Troubleshooting:
+* Make sure to change the name of the workstation to ad01 or something before configuring the ADDS!
+* Make sure the firewall is running whenever doing configurations 
+* Keep track of passwords and the different local users, local admins, domain users, and domain admin accounts!
+* Configure reverse primary lookup before doing the forward lookup configurations.
 
 ***
 # New Tech Terms and Unfamiliar Steps
+
+* **Foward Lookup vs. Reverse Lookup**: 
+* **Active Directory**: 
+* **DNS**: 
+
+**References:**
+* DNS: https://www.cloudflare.com/learning/dns/what-is-dns/ 
+* ADDS: https://www.techtarget.com/searchwindowsserver/definition/Active-Directory
+* DNS Lookup: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both
