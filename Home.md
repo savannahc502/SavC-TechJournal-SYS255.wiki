@@ -11,6 +11,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 ADDS Class Notes 9/5/23]]
 
+[[SYS-255 A Deeper Look at DNS]]
+
 ***
 # Useful Links: 
 
