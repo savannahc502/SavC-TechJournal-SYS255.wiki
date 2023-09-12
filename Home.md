@@ -13,8 +13,6 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 A Deeper Look at DNS]]
 
-***
-
 ## [[Week 3: Linux]]
 
 [[SYS-255 Linux Class Notes 9/12/23]]
