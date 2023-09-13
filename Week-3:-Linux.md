@@ -4,4 +4,4 @@
 
 # New Linux Commands
 
-# Important Things to Note & Troubleshooting:
+# Important Things to Note & Troubleshooting
