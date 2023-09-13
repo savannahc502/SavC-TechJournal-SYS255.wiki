@@ -2,6 +2,6 @@
 
 # Procedure of Lab-03 | Linux and DHCP
 
-# Important Things to Note & Troubleshooting:
+# New Linux Commands
 
-# New Tech Terms and Unfamiliar Steps: 
+# Important Things to Note & Troubleshooting:
