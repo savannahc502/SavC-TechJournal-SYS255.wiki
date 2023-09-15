@@ -86,8 +86,6 @@ command shows you this."
 
 # New Linux Commands 
 
-Great GitHub Page for Exploring More Commands: https://github.com/trinib/Linux-Bash-Commands
-
 * _pwd_ Shows the current directory 
 * _cd_ Changes the directory. When using this command, you navigate up to different directories. 
 * _cd /home_ or _cd ~_ Brings you to the home directory
@@ -98,7 +96,10 @@ Great GitHub Page for Exploring More Commands: https://github.com/trinib/Linux-B
 * _mkdir_ Makes a new directory. 
 * _yum install_ will install a packet that you tell the PowerShell to install. 
 * _sudo_ Superuser do, elevates permissions of the user as a "one time" thing. 
-* _groups_ 
+* _groups_ Shows the groups that the current user is a member of. 
+* _sudo -i_ Allows you to act as the root user for a longer amount of time
+* _exit_ Logouts of the current user. 
+* _whoami_ Displays current user. 
 
 
 ## Exploring Linux History 
@@ -114,3 +115,14 @@ Great GitHub Page for Exploring More Commands: https://github.com/trinib/Linux-B
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/19b45356-f5b3-47a3-82ad-bf8b1db38805)
 
 # Additional Linux Commands
+
+Great GitHub Page for Exploring More Commands: https://github.com/trinib/Linux-Bash-Commands
+More Linux Commands: https://www.ubuntupit.com/best-linux-commands-to-run-in-the-terminal/ 
+
+* _rmdir_ Removes the given directory
+* _df_ Displays disk space information from the files
+* _kill_ Will stop a process immediately. 
+* _alias_ Used to replace a word with another string (like creating your own shortcuts in Linux) 
+* _fortune_ Shows silly fortunes for you, at random. 
+* _lsblk_ Shows a tree structure of the available devices on the system. 
+* _mount_ Attaches a file system or device to a directory in the Linux file hierarchy. 
