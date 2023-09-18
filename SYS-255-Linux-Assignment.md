@@ -106,8 +106,8 @@ The `man` command allows you to find more about a given a command. Simply type `
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0bcf5cb0-5c86-43f0-872b-6219953eddf3)
 
-### 12. The who command
+### 12. The who and whoami command
 
-The `who` command lets you know which user is logged in. 
+The `who` or `whoami` command lets you know which user is logged in. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5b49b5f2-aaed-49ad-aa43-a8e0c40e3f23)
