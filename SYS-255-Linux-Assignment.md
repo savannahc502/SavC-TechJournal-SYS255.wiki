@@ -75,6 +75,39 @@ References:
 
 ### 8. Static IP Addressing on CentOS
 
-"In your own words, please list out the process for setting a static IP address on CentOS Linux (you did this in the lab and it is documented in the video and the wiki links). Provide a link to your tech journal article.
+* Type nmuti into the command line to make the GUI pop up 
+* Press enter on “Edit the connection”
+* Change IPv4 address to manual
+* Type in the the IPv4 address, gateway, DNS server and the search domains. Don’t forget to include the subnet masks. 
+* Set the hostname. 
+* Restart the network with the `systemctl restart network`. After this command, when `ifconfig` is run, the new information will be available. 
 
 Link to original nmtui documentation: https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux#nmtui-application 
+
+### 9. Define a Linux Shell
+
+A shell is a user-friendly, command-line interface that takes commands from the user and gives them to the operating system to perform. The commands have to be commands that the computer already understands. On Linux systems, this is called bash. 
+
+Reference: https://linuxcommand.org/lc3_lts0010.php
+
+### 10. The Difference Between su and sudo -i
+
+`sudo` command is used when you want to run one command as the root user with root user permissions. When you use `sudo -i`, you're giving yourself time to enact multiple commands as the root user.
+
+`su` command is used to switch users while you're in the command line. If the command is not followed by the name of a user, then it defaults to switching to the root user.  
+
+Reference: https://access.redhat.com/discussions/7009544
+
+### 11. Manual Command
+
+The `man` command allows you to find more about a given a command. Simply type `man` followed by the command you want to know more about. Here is the example of the man command applied to `tree`. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/36e0312f-2bb2-4b66-b76c-92acc37ce3d5)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0bcf5cb0-5c86-43f0-872b-6219953eddf3)
+
+### 12. The who command
+
+The `who` command lets you know which user is logged in. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5b49b5f2-aaed-49ad-aa43-a8e0c40e3f23)
