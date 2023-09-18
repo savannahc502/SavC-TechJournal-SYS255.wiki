@@ -73,6 +73,8 @@ To use the command, you can use the cat command followed by the directory/file y
 References: 
 * https://docs.oracle.com/cd/E19504-01/802-5826/6i9iclf5k/index.html 
 
-### 8. "In your own words, please list out the process for setting a static IP address on CentOS Linux (you did this in the lab and it is documented in the video and the wiki links). Provide a link to your tech journal article.
+### 8. Static IP Addressing on CentOS
+
+"In your own words, please list out the process for setting a static IP address on CentOS Linux (you did this in the lab and it is documented in the video and the wiki links). Provide a link to your tech journal article.
 
 Link to original nmtui documentation: https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux#nmtui-application 
