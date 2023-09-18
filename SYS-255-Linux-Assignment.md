@@ -2,7 +2,7 @@ Assignment Summary: This assignment asks us to use the DHCP CentOS device we con
 
 *** 
 
-1. _**5 Common Linux Directories and their Purposes:**_
+### 1. _**5 Common Linux Directories and their Purposes:**_
 
 1. / (the root directory): this is the “top of the tree.” All other directories and files in a Linux system fall underneath this directory. 
 2. /boot: this is the boot loader directory and contains the files needed to boot up the machine, including the Linux kernel. This is dangerous to mess with. 
@@ -14,11 +14,11 @@ References:
 * https://linuxhandbook.com/linux-directory-structure/ 
 * https://www.makeuseof.com/linux-directory-structure-explained/ 
 
-2. _**The “cd” command is used to change directories in Linux, and “cd ..” quick changes to the home directory.**_ 
+### 2. _**The “cd” command is used to change directories in Linux, and “cd ..” quick changes to the home directory.**_ 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5df51c56-7ab8-46e2-8aac-8616116e95b0)
 
-3. _**The mkdir command is used to create a new directory underneath the directory you're currently enacting from.**_ 
+### 3. _**The mkdir command is used to create a new directory underneath the directory you're currently enacting from.**_ 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d68f8c2a-82a2-4496-86dc-d5aeb9ef7b4b)
 
@@ -27,7 +27,7 @@ Use the cp command followed by the file you want to copy followed by the directo
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/08879136-1618-4d9e-8bcf-a24e2ba7ee31)
 
-4. **_What are the two major text editors used in Linux? Provide a screenshot of ~/sys255/assignment/hosts in each of these editors (two screenshots)._** 
+### 4. **_What are the two major text editors used in Linux? Provide a screenshot of ~/sys255/assignment/hosts in each of these editors (two screenshots)._** 
 
 The two major text editors used in Linux are command-line text editors, like vim or nano, and GUI text editors, like Atom or Sublime. The most common ones used are Vim and Nano, both command-line text editors. 
 
@@ -47,14 +47,14 @@ Nano:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c2277c7b-8808-4c31-9016-338712f08226)
 
-5. The /etc/passwd file contains a list of user accounts in Linux. Its contents can be shown using the `cat` command. 
+### 5. The /etc/passwd file contains a list of user accounts in Linux. Its contents can be shown using the `cat` command. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5ad59fa8-8204-4d43-b4f6-d4bf892043fe)
 
 References: 
 * https://www.cyberciti.biz/faq/linux-list-users-command/ 
 
-6. Which command would you use to create a user account named champlain and set its password: `sudo useradd champlain`. Do so from the home ~ directory. Then use `sudo su` to then be able to use `cd champlain`, and then use the `passwd` command to change the password. 
+### 6. Which command would you use to create a user account named champlain and set its password: `sudo useradd champlain`. Do so from the home ~ directory. Then use `sudo su` to then be able to use `cd champlain`, and then use the `passwd` command to change the password. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/51771cc1-1cbe-44d8-a57f-a07bb0db6e74)
  
@@ -64,7 +64,9 @@ References:
 * https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/ 
 * Hannelore Sanokklis gave me advice about the sudo su command. 
 
-7. **_The | grep command is used to find a specific word in a set of files_**. To use the command, you can use the cat command followed by the directory/file you’re searching in, followed by the pipe (|) and grep, followed by the word you’re searching for. 
+### 7. **_The | grep command is used to find a specific word in a set of files_**. 
+
+To use the command, you can use the cat command followed by the directory/file you’re searching in, followed by the pipe (|) and grep, followed by the word you’re searching for. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/54aad905-55d2-4899-8a45-0da31a84b8a9)
 
@@ -73,4 +75,4 @@ References:
 
 ### 8. "In your own words, please list out the process for setting a static IP address on CentOS Linux (you did this in the lab and it is documented in the video and the wiki links). Provide a link to your tech journal article.
 
-Link: 
+Link to original nmtui documentation: https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux#nmtui-application 
