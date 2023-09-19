@@ -1,6 +1,7 @@
 * What is DHCP: https://www.techtarget.com/searchnetworking/definition/DHCP
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5bf9db3b-fc38-459d-a222-c7cfb5e48e27)
+* DORA
 
 Transport Layer: 
 * DHCP cannot use TCP as the transport protocol because TCP requires both end-points to have unique IP addresses. Therefore, it uses UDP. 
