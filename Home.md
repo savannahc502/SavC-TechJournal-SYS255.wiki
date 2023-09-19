@@ -23,3 +23,4 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 # Useful Links: 
 
 * https://cybersecurityguide.org/
+* What is DHCP: https://www.techtarget.com/searchnetworking/definition/DHCP
