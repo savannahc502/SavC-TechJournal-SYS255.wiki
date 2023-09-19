@@ -19,8 +19,11 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 Linux Assignment]]
 
+## [[Week 4: DHCP]]
+
+[[SYS-255 DHCP Notes 9/19/23]]
+
 ***
 # Useful Links: 
 
 * https://cybersecurityguide.org/
-* What is DHCP: https://www.techtarget.com/searchnetworking/definition/DHCP
