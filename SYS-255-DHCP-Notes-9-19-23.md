@@ -52,3 +52,5 @@ Linux File Permissions Assignment:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1963aa49-46bd-4e9e-a837-53ae9eb13377)
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/6fd00fa7-3e07-4360-ad7a-24086166e5d7)
+
+* chown = changing ownership of a file
