@@ -9,3 +9,6 @@
 # DHCP and Wireshark: Further Research 
 
 # Helpful Links
+
+* VI Information and Commands: https://www.computerhope.com/unix/uvi.htm#Making-Simple-Changes 
+* Linux Static and Dynamic IP Addressing: https://www.redhat.com/sysadmin/static-dynamic-ip-2 
