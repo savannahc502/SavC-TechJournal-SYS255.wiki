@@ -82,7 +82,7 @@ Reference: https://www.redhat.com/sysadmin/static-dynamic-ip-2
 
 Instructions: Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
 
-1. DHCP DORA Packets
+`1. DHCP DORA Packets`
 
 DHCP is a service that allows its clients to request dynamically assigned IP addresses so that the Network Admin does not have to statically assign all IP addresses (super important in a large environment). This is done through packet exchanges known as the DORA process. 
 
@@ -101,7 +101,7 @@ References:
 * https://www.pynetlabs.com/what-is-dhcp/
 * https://www.geeksforgeeks.org/how-dora-works/
 
-2. DHCP and DNS Relationship
+`2. DHCP and DNS Relationship`
 
 Check out my [DNS Overview](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DNS-Overview) first. 
 
