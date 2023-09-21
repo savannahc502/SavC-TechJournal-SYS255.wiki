@@ -84,7 +84,36 @@ Instructions: Explore 3 other items related to DHCP, and dig into their related 
 
 1. DHCP DORA Packets
 
-2. 
+DHCP is a service that allows its clients to request dynamically assigned IP addresses so that the Network Admin does not have to statically assign all IP addresses (super important in a large environment). This is done through packet exchanges known as the DORA process. 
+
+We tested this out in the lab -- by using Wireshark to capture the IP renewal process and filtering for the UDP 67, we can see the DORA process clearly: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/064c8bdd-8c3d-4b92-b190-dacb26471fa5)
+
+* Discover Packet: this is the broadcast packet that the workstation is sending out in an attempt to locate the DHCP server it needs to assign its IP address
+* Offer Packet: This is the DHCP server sending an IP address offer to the device, which requires acceptance. 
+* Request Packet: This is the workstation receiving the offer, and then sending a "yes, please, thank you" back to the DHCP server, claiming the IP. 
+* ACK Packet: This is the DHCP server responding to the workstation, stating that it has permission to update with the IP address. The acknowledge packet contains information like the IP address Lease time, DNS, etc. 
+
+This process is very important since both the server and the workstation need to update their records according to the new assignments. It's also important to note that IP Dynamic Addressing is on a "first come first serve" basis -- the DHCP will assign based on the next lowest value available IP. 
+
+References: 
+* https://www.pynetlabs.com/what-is-dhcp/
+* https://www.geeksforgeeks.org/how-dora-works/
+
+2. DHCP and DNS Relationship
+
+Check out my [DNS Overview](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DNS-Overview) first. 
+
+The DHCP Server is responsible for dynamically assigning IP addresses, and other network parameters, to the devices on a given network. The Domain Name System (DNS) Servers are responsible for translating the domain names like google.com into computer-readable IP addresses. When dynamically assigning IP addresses, the DHCP Server will provide information other than the IP that allows the client to properly connect to the LAN and the internet. This includes the DNS server, which in our LAN is 10.0.5.5. In the screenshot below, you can see the DNS information sent to the workstation in the ACK packet: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/aeecf5eb-db94-48ef-b6dd-ab2dceac100c)
+
+References: 
+* https://community.fs.com/blog/dhcp-and-dns-difference.html
+* https://its.umich.edu/enterprise/wifi-networks/dns-dhcp
+* https://www.univention.com/blog-en/2019/03/brief-introduction-dhcp-dns/
+* https://www.cloudns.net/blog/dns-vs-dhcp/
 
 3. 
 
