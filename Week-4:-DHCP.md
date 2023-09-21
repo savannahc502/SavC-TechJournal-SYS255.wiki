@@ -115,9 +115,22 @@ References:
 * https://www.univention.com/blog-en/2019/03/brief-introduction-dhcp-dns/
 * https://www.cloudns.net/blog/dns-vs-dhcp/
 
-3. 
+3. DHCP Options and BOOTP
+
+DHCP is the modern version of BOOTP, which was a manual way of assigning IP addresses and subnet masks. BOOTP offered parameters for networking, firmware, and software. With DHCP, the client can request options along with the IP address in order to gain more useful information. One of those options is DNS Server information, as I touched upon above in answer 2 (that's how I found this topic). 
+
+Common DHCP options include subnet masks, gateway information, DNS server location, lease time, hostnames, and more -- and all of the DHCP options have number codes to go with them, as specified in the RFC for DHCPv4. 
+> The RFC (Request for Comments) is a document that holds specifications for a recommended technology. "RFCs are used by the [Internet Engineering Task Force](https://www.pcmag.com/encyclopedia/term/internet-engineering-task-force) (IETF) and other standards bodies. First used during the creation of the ARPAnet protocols back in the 1970s, the IETF has published more than 3,000 RFCs, all of which can be looked up at [www.ietf.org/rfc.html](http://www.ietf.org/rfc.html). See Internet Engineering Task Force" (https://www.pcmag.com/encyclopedia/term/rfc).
+
+I found the options that the client was requesting from the DHCP Server under the Discover Packet, under the "Option: (55) Parameter Request List": 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8fc6cf8e-0ac2-4aa5-a2b3-049b24b06ff4)
+
+References: 
+* https://efficientip.com/glossary/dhcp-option/
+* https://www.iana.org/assignments/bootp-dhcp-parameters/bootp-dhcp-parameters.xhtml (not super helpful for my responses but interesting) 
+* https://www.geeksforgeeks.org/dhcp-bootp-statistics-in-wireshark/ 
 
 ## Helpful Links
-
 * VI Information and Commands: https://www.computerhope.com/unix/uvi.htm#Making-Simple-Changes 
 * Linux Static and Dynamic IP Addressing: https://www.redhat.com/sysadmin/static-dynamic-ip-2 
