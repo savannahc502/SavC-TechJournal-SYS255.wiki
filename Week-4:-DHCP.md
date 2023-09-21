@@ -80,6 +80,14 @@ Reference: https://www.redhat.com/sysadmin/static-dynamic-ip-2
 
 ## DHCP and Wireshark: Further Research 
 
+Instructions: Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
+
+1. DHCP DORA Packets
+
+2. 
+
+3. 
+
 ## Helpful Links
 
 * VI Information and Commands: https://www.computerhope.com/unix/uvi.htm#Making-Simple-Changes 
