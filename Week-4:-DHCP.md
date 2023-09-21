@@ -115,7 +115,7 @@ References:
 * https://www.univention.com/blog-en/2019/03/brief-introduction-dhcp-dns/
 * https://www.cloudns.net/blog/dns-vs-dhcp/
 
-3. DHCP Options and BOOTP
+`3. DHCP Options and BOOTP`
 
 DHCP is the modern version of BOOTP, which was a manual way of assigning IP addresses and subnet masks. BOOTP offered parameters for networking, firmware, and software. With DHCP, the client can request options along with the IP address in order to gain more useful information. One of those options is DNS Server information, as I touched upon above in answer 2 (that's how I found this topic). 
 
