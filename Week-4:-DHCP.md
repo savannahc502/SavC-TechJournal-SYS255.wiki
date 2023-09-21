@@ -23,6 +23,25 @@ Once remote in, we used the [Vim Text Editor](https://github.com/savannahc502/Sa
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/7defa74c-a1c6-43a2-8425-950bad378899)
 * Type `"i" while in the file to enter editing mode`, use the arrow keys to move around, type escaping to no longer be editing, `type ":wq" or ":q!" (quite and save or quite and don't save)`. 
 
+### Helpful Vi Commands from @Hsanokklis
+* https://www.computerhope.com/unix/uvi.htm
+* https://www.cyberciti.biz/faq/how-do-i-save-changes-in-vim/
+
+* vi filename or vim vim filename
+
+Goes into the file
+* h --> left
+* j --> down
+* k --> up
+* l --> right
+
+Esc: Cancel any command you've started typing
+Return: Complete certain commands and execute them
+Delete: Interrupts anything that the editor has been doing and brings you back to the default state of the editor
+:w - will write the contents to save them
+:q - This will quit vi
+i - will allow you to start typing in vi
+
 ### Starting DHCP Services
 * Whenever chasing a configuration file, you need to start or restart the service. 
 * Acting as root, use the `systemctl start dhcpd` command. We are starting instead of restarting right now since this is the first time we are launching the service. You can run `systemctl status dhcpd` to check that it worked after: 
