@@ -2,7 +2,6 @@
 Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes from Champlain College's SYS-255 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. Copying from this or any of my wikis is discouraged due to your risk of commiting plagiarism and copyright issues. 
 
 ***
-# SYS-255 Notes
 ## [[Week 1: Virutal Firewall and Workstation Configuration]]
 
 [[SYS-255 DNS Overview]]
