@@ -23,6 +23,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 DHCP Notes 9/19/23]]
 
+[[SYS-255 DHCP HW Quiz]]
+
 ***
 # Useful Links: 
 
