@@ -1,6 +1,6 @@
 DHCP Stands For `Dynamic Host Configuration Protocol`
 
-DHCP primarily assigns `IP addresses` to hosts. It also can assign the 
+DHCP primarily assigns `IP addresses` to hosts. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8098bb35-f0b2-4d29-9419-c3696aa4440c)
 
