@@ -42,9 +42,19 @@ Once remote in, we used the [Vim Text Editor](https://github.com/savannahc502/Sa
 * Go into the IPv4 Properties settings and change the static IP addressing to "Obtain an IP address automatically" and "Obtain DNS Server address automatically". 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c4b2e4d6-e708-4381-ad52-22bcd0ff9c5b)
+* Check that this has worked by looking for the DHCP Server IP address (10.0.5.3) in the command prompt of the Windows 10 Client with the `ipconfig /all` command. 
 
-### Editing Lease Time for DHCP
+### Editing Lease Time for DHCP 
+* `ipconfig /release` and `ipconfig /renew` in Windows PowerShell will release and then renew the IP Address that it is dynamically being assigned. 
 
+To edit lease time for the DHCP, use the `vi /etc/dhcp/dhcpd.conf` to go back into the file. There, you will type what is pictured below. 
+* default-lease-time
+* max-lease-time
+* Lease times are done in minutes, you can use hashtags to add comments (similar to Python). 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d015a295-c73a-4e29-98d5-ef38c4c676ac)
+
+Reference: https://www.redhat.com/sysadmin/static-dynamic-ip-2
 
 ## Notes and Troubleshooting
 * Most noteworthy issues were navigating the VIM text editor. Use the [Vim Text Editor](https://www.computerhope.com/unix/uvi.htm#Making-Simple-Changes) documentation to aid in this.
