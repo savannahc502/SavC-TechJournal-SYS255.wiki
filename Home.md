@@ -24,6 +24,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 DHCP HW Quiz]]
 
+[[SYS-255 Securing SSH Lab]]
+
 ***
 # Useful Links: 
 
