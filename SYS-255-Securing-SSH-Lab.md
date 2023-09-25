@@ -22,5 +22,9 @@
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e39780cd-6be9-43a6-9b29-d85d18784899)
 * Make sure to attempt logging in SSH Root before doing this so that failed attempts actually show up. 
 
+### User ID in Linux Kernel
+* https://linuxhandbook.com/uid-linux/
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/3695ef7e-3ba4-4038-81a7-37fd987af7d4)
 
 
