@@ -1,4 +1,5 @@
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/091a81c2-8f1e-44e2-8d1c-962514fd3470)
+* Champlain College Material
 
 ### How to Disable the SSH Root Login: 
 
