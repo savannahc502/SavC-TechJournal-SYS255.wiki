@@ -27,4 +27,9 @@
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/3695ef7e-3ba4-4038-81a7-37fd987af7d4)
 
+You can determine the root user’s identification (UID) and group ID (GID) by using the cat command and examining the /etc/passwd file amd doing a grep search for root. This file contains user information. 
+ 
+The UID is the third field and the GID is the fourth field, both 0 in this case. This is because in CentOS, and most Linux distributions, 0 is reserved for the root user. Looking at the failed log attempts, the log-in by root user failed because the uid was less than or equal to 1000. In this case, the UID for root is 0, and therefore could not log in. The logic behind securing root SSH login is by not allowing users with an ID of less than 1000 remote SSH into the system. According to the reference article, “In Ubuntu and Fedora, UID for new users start from 1000” – so, other users should be able to remote in, just not the root user. 
+
+Reference: https://linuxhandbook.com/uid-linux/ 
 
