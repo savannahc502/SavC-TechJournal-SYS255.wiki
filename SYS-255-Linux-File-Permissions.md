@@ -53,5 +53,11 @@ Solve the following file access control issues:
 * d stands for directory
 * First rwx gives alice owner full permissions. Second set of three give no permissions to group, third give no permissions to others. These type of permissions can be changed for both directories and files. 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/f2c7a237-2b82-41c8-bf1d-2b13e4b90e15)
+* `groupadd` to create the marketing and management groups
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/69d49879-7154-4af1-8bb9-85f37ebfc3b3)
+* `usermod -aG` for adding the users to their groups
+
 ### Helpful Links:
 * https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks 
