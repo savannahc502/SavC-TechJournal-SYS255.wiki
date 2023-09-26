@@ -35,6 +35,15 @@ Solve the following file access control issues:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/854d4960-8e7f-4dcf-be79-a830a7c5afa5)
 
 ### File Permission Procedure: 
+* SSH or PuTTY SSH into the DHCP
+* Login as savannah, use `sudo -i` to create a privileged root user session
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e5a60e60-d696-489e-9832-ccdc8950812f)
+* `useradd` to create bob, alice, and fred
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1767904c-0d12-4e3a-969e-8a09a1eb260c)
+* `passwd` for each new user
+
 
 
 ### Helpful Links:
