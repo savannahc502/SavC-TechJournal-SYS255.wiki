@@ -72,5 +72,13 @@ Solve the following file access control issues:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/aa06e374-d381-4d03-ab8c-aed89605f64f)
 * Using `chmod 0-rwx /marketing` to remove others' permissions. 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/fa9d203e-85ef-4c17-97ee-bc875b243ccd)
+* Messing with management directory permissions
+* Keep messing until it looks like the deliverable. 
+
+* Use the echo commands to create the specified files
+* Use the same commands to change permissions, owners, and groups of the files until it looks like the deliverable above. 
+* chown can be used to change the owner so that way fred can have rwx, but bob will just have r access to the specific file in the marketing directory. 
+
 ### Helpful Links:
 * https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks 
