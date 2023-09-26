@@ -59,5 +59,13 @@ Solve the following file access control issues:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/69d49879-7154-4af1-8bb9-85f37ebfc3b3)
 * `usermod -aG` for adding the users to their groups
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8b3b6d8d-82e4-44e1-863c-a7875ab3287e)
+* `mkdir` to create the directories
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b1fbfc68-6614-4326-aafd-dfe635e26458)
+* `ls -l /` to check that the directories were created
+
+
+
 ### Helpful Links:
 * https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks 
