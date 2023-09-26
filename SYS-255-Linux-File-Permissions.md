@@ -44,7 +44,14 @@ Solve the following file access control issues:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1767904c-0d12-4e3a-969e-8a09a1eb260c)
 * `passwd` for each new user
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1ce432eb-1ed6-4743-9197-8fccdbf6e6ae)
+* `ls /home` to see the users
+* `ls -ld /home` permissions for directory home and alice home
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/98c7bc38-38ff-49ac-bb1f-58c926ca6cd8)
+* First alice is the owner, second alice is the group. 
+* d stands for directory
+* First rwx gives alice owner full permissions. Second set of three give no permissions to group, third give no permissions to others. These type of permissions can be changed for both directories and files. 
 
 ### Helpful Links:
 * https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks 
