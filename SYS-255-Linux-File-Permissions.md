@@ -11,5 +11,31 @@ Solve the following file access control issues:
 * Bob and Fred should be able to see newproducts.txt, but only Fred should be able to modify the file
 * Alice is the manager.  The new file, /management/bobreview.txt should only be accessible to Alice and the management group
 
+### Helpful Linux Commands
+
+> Omit the parenthesis for commands below
+
+* `groupadd (groupname)` adds a new group
+* `usermod -aG (groupname) (username)` adds a user to a group > a is for append, G is for group
+* `adduser` adds a new user
+* `mkdir /(directoryname)` adds new directory
+* `rmdir /(directoryname)` removes directory
+* `su (username)` switch user
+* `passwd (username)` changes user's password
+* `ls -ld /(directoryname)` view the permissions for a directory
+* `ls -l /(directoryname)` view all files and permissions within a directory
+* `echo (word) > something.txt` saves the word to the new file you're creating
+* `chgrp (group) /(directoryname)` changes the group of the directory Follow the directory by a file to change individual file group. 
+* `chown (group) /(directoryname)` change ownership of the file. Follow the directory by a file to change individual file ownership. 
+* `cd ~` switch to home directory
+* `chmod (ugo)(-+)(rwx) file` allows to change the permissions of the file for the owner (u), group (g), and others (o). RWX is read, write, executre
+
+### Deliverable:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/854d4960-8e7f-4dcf-be79-a830a7c5afa5)
+
 ### File Permission Procedure: 
 
+
+### Helpful Links:
+* https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks 
