@@ -65,7 +65,12 @@ Solve the following file access control issues:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b1fbfc68-6614-4326-aafd-dfe635e26458)
 * `ls -l /` to check that the directories were created
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/30a0e9fb-4bbc-4ea9-afdc-0fa2bac7cc61)
+* `chgrp`to make marketing the group of the marketing directory
+* You can login as alice using the `su` and `cd ~` commands to check that she cannot access the directory. 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/aa06e374-d381-4d03-ab8c-aed89605f64f)
+* Using `chmod 0-rwx /marketing` to remove others' permissions. 
 
 ### Helpful Links:
 * https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks 
