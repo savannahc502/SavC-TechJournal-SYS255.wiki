@@ -76,9 +76,9 @@ Solve the following file access control issues:
 * Messing with management directory permissions
 * Keep messing until it looks like the deliverable. 
 
-* Use the echo commands to create the specified files
+* Use the `echo` commands to create the specified files
 * Use the same commands to change permissions, owners, and groups of the files until it looks like the deliverable above. 
-* chown can be used to change the owner so that way fred can have rwx, but bob will just have r access to the specific file in the marketing directory. 
+* `chown` can be used to change the owner so that way fred can have rwx, but bob will just have r access to the specific file in the marketing directory. 
 
 ### Helpful Links:
 * https://www.pluralsight.com/blog/it-ops/linux-file-permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks 
