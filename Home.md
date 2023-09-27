@@ -28,6 +28,12 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 Linux File Permissions]]
 
+## [[Week 5: ADDS and Group Policy]]
+
+[[SYS-255 Assessment Prep]]
+
+[[SYS-255 ADDS and Group Policy Assignment]]
+
 ***
 # Useful Links: 
 
