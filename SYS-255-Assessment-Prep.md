@@ -5,20 +5,20 @@ Preparing for Week 6 Lab, where everything will be exploded back to ground zero.
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b3e7520c-ee16-44e1-94e1-ad94fb56f849)
 
-[Firewall:](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration)
+Firewall:
 - fw01-savannah
 - Network adapters to LAN and WAN configured using em0 and em1
 - pfSense opensource firewall services: acts as gateway, upstream DNS, and firewall
 - LAN: 10.0.5.2/24
 - WAN: 10.0.17.103/24
 
-[Active Directory:](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29)
+Active Directory:
 - ad01-savannah
 - Network adapter to the LAN
 - A workstation configured with Server Manager to provide Active Directory and DNS services. 
 - 10.0.5.5/24
 
-[DHCP: ](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux)
+DHCP:
 - dhcp01-savannah
 - Network adapter to the LAN
 - Linux CentOS - only a CLI, no browser 
@@ -33,7 +33,7 @@ Workstation:
 
 # Overall Doomsday Plans
 
-Firewall:
+[Firewall:](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-1%3A-Virutal-Firewall-and-Workstation-Configuration)
 * Set the cabling/interfaces in VSphere
 * Use the Firewall console to link IP address to em0/em1 cables
 
@@ -49,7 +49,7 @@ Workstation:
     - Hostname
     - DNS 8.8.8.8
 
-ADDS: 
+[ADDS:](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29)
 * Set the cabling/interfaces
 * Hostname, IP, subnet, DNS, gateway
 * Add local user account and give it admin privileges
@@ -63,7 +63,7 @@ ADDS:
     - Change DNS to AD server 
     - Make the workstation a client of the ADDS
 
-[DHCP:](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-4%3A-DHCP) 
+[DHCP:](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-4%3A-DHCP) and [Linux](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux)
 * Set the cabling/interfaces
 * Use [nmtui](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux#nmtui-application) to set the IP, DNS, and Hostname
 * Create a user account and elevate to wheel (admin)
