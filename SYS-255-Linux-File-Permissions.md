@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/00156fcc-f7a3-4535-9569-f5f6fceb7891)
 
 _**Goals of the Lab:**_
