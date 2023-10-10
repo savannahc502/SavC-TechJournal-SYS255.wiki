@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/091a81c2-8f1e-44e2-8d1c-962514fd3470)
 * Champlain College Material
 
