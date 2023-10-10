@@ -11,8 +11,6 @@ The image below, from the lab, shows the basic architecture of what we will be a
 
 # Procedure of Lab-01 | Environment Setup
 
-Deliverables PDF: [Ciak Deliverables _ Lab 01 _ Environment Setup _ SYS255.pdf](https://github.com/savannahc502/SavC-TechJournal-SYS255/files/12499057/Ciak.Deliverables._.Lab.01._.Environment.Setup._.SYS255.pdf)
-
 * The link for entering the VSphere Cyber Local is https://vcenter02.cyber.local. You will need Champlain Credentials to login. 
 > https://viewportal.champlain.edu/?includeNativeClientLaunch=true
 * Click through all the drop-downs and enter the firewall interface. There is an edit icon to the right of the VM's name. 
