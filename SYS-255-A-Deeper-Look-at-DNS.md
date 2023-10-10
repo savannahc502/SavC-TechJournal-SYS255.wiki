@@ -5,34 +5,24 @@
 * Ping a non-existent website, the firewall, and champlain.edu. 
 * Do this while running an ethernet wireshark capture. 
 
-# DNS Assignment Deliverables:
+# DNS Assignment Notes:
 
 > Contains notes from the lab, not the full deliverables. 
+ 
+* IPv4 flag extended shows protocols
+* UDP = (User Datagram Protocol). 
 
-Deliverable 1: 
-* Destination IP:  10.0.5.5 (adds server) 
-* Destination Ports: 53 using the UDP (User Datagram Protocol). 
-
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/aff0d194-189c-4af0-a18f-8f9f6f24d8f4)
-
-Deliverable 2: 
+UDP and TCP with DNS: 
 * `DNS traffic always uses port 53 with UDP`
 * Sometimes DNS will use TCP (Transmission Control Protocol) to communicate if a packet is too large for a UDP packet.
 * Reference: [Is DNS TCP or UDP port 53? - Infoblox](https://www.infoblox.com/dns-security-resource-center/dns-security-faq/is-dns-tcp-or-udp-port-53/)
 
-Deliverable 3: 
+WireShark and DNS: 
 * The `filter for DNS traffic in Wireshark is simply dns`
-
-Deliverable 4: 
 * The authoritative name server section in Wireshark, if present in the DNS traffic, can be found as a drop-down in the bottom right window under the Domain Name System (response) frame. 
+* The reply code section in Wireshark, can be found as a drop-down in the bottom right window under the Domain Name System (response) frame in the flags section. > The code for a website domain that does not exist is "reply code was No such name (3).” 
 
-Deliverable 5: 
-* The reply code section in Wireshark, can be found as a drop-down in the bottom right window under the Domain Name System (response) frame in the flags section. 
-* The code for a website domain that does not exist is "reply code was No such name (3).” 
-
-Deliverable 8: 
-
-There are many DNS record types, here are just a few: 
+DNS Record Types:
 
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-5eba8110-7fff-3826-a17e-b901dd5b1cf6">
