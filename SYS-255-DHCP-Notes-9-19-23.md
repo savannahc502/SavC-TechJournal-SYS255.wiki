@@ -1,5 +1,9 @@
 Screenshots are from Joe Eastman's Google Slide Presentation "DHCP + SSH + Linux Permissions" at Champlain College. 
 
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 * What is DHCP: https://www.techtarget.com/searchnetworking/definition/DHCP
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5bf9db3b-fc38-459d-a222-c7cfb5e48e27)
