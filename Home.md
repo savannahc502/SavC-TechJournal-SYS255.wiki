@@ -6,7 +6,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 ***
 ## [[Week 1: Virutal Firewall and Workstation Configuration]]
 
-[[DNS Overview Notes]
+[[DNS Overview Notes]]
 
 ## [[Week 2: ADDS (Active Directory Domain Services)]]
 
