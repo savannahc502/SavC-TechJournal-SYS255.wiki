@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note taking and academic purposes only.
+
+*** 
+
 Module 1: Course Overview and Lab Prep
 
 # Summary of Lab-01 | Environment Setup
