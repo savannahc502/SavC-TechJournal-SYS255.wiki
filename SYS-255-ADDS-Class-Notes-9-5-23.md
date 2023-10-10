@@ -1,3 +1,5 @@
+Information on this page is either paraphrased or copied from Champlain College PowerPoints. This is for note taking and academic purposes only.
+
 Notes Copied From https://github.com/Hsanokklis/2023-2024-Tech-journal/wiki/SYS-255-Notes-9.5.2023 
 
 [Microsoft Active Directory](https://en.wikipedia.org/wiki/Active_Directory)
