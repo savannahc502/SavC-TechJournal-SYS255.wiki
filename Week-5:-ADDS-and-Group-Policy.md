@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ## Summary of Lab-05: ADDS and Group Policy
 Explored the creation and management of Organizational Units (OU and group user policies in the Windows Server Manager application on my adds01-savannah VM. First, the OU SYS255 was created with the folders (child OUs) Accounts, Groups, and Computers. Users Alice, Bob, and Charlie were added to the Accounts and wks01-savannah was added to the Computers. A new global security group called custom-desktop was made and added to a new GPO that removed the recycling bin. I also tested out computer policies by removing the last user login feature. 
 
