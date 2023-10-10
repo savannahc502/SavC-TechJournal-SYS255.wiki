@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 ## Summary of Lab-04: DHCP and PuTTY
 In this lab, we had to access the CentOS DHCP server through SSH, which could be done through Powershell and/or the PuTTY application. While the lab specifies that the PuTTY application should be downloaded on the AD Server, I found that the AD server ran very slow. Instead, I used the PuTTY application on the workstation (wks01-savannah) to remote into the DHCP server to install the DHCP services. 
 
