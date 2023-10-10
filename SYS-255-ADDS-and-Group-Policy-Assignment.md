@@ -1,3 +1,7 @@
+Information on this page may be paraphrased or copied from Champlain College materials. Avoid coping as you may be committing plagiarism. This is for note-taking and academic purposes only.
+
+*** 
+
 Group Policy Troubleshooting Commands: 
 * `gpresult`
   - This command displays the RSOP (Resultant Set of Policy), which are the current group policies and settings applied by the domain controller. 
