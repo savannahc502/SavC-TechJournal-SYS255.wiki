@@ -36,7 +36,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 ADDS and Group Policy Assignment]]
 
-## [[Week 6: Server Core and File Services]]
+## [[Week 7: Server Core and File Services]]
 
 [[SYS-255 Server Core and File Services Class Notes]]
 
