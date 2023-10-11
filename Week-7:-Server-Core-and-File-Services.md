@@ -1,4 +1,5 @@
 Current Machines:
+* Domain: savannah.local
 * ad02-savannah
   - ad-assessment2-SYS-255-**03**-savannah.ciak
   - 10.0.5.6/24
