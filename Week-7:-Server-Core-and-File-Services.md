@@ -1,5 +1,6 @@
 Current Machines:
 * Domain: savannah.local
+  - Domain Admin: savannah.ciak-adm | TimeToFight2023!
 * ad02-savannah
   - ad-assessment2-SYS-255-**03**-savannah.ciak
   - 10.0.5.6/24
