@@ -19,3 +19,6 @@ New Machine:
   - fs01-SYS-255-02-savannah.ciak 
   - 10.0.5.8/24
   - Initial Admin: Administrator | TimeToFight2023!
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/47ecf460-d4c7-452f-97d6-8f3b57d8d223)
+
