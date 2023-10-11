@@ -16,5 +16,4 @@ New Machine:
 * fs01-savannah
   - fs01-SYS-255-02-savannah.ciak 
   - 10.0.5.8/24
-  - Local Admin: 
-    - savannah.locfs | TimeToFight2023!
+  - Initial Admin: TimeToFight2023!
