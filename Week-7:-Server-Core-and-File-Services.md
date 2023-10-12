@@ -24,4 +24,4 @@ New Machine:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ff81ba58-b087-44cb-8e63-c1a19e9c94be)
 
-Left off page 8 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/81501c19-8fdb-4144-acc7-db733e4df43e)
