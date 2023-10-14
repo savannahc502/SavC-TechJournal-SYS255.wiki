@@ -27,6 +27,10 @@ New Machine:
 
 ## Group Policy and Mapping Network Drives
 
+Resources:
+* https://woshub.com/map-network-drives-shared-folders-gpo/
+* https://activedirectorypro.com/map-network-drives-with-group-policy/
+
 
 ***
 Other For Now:
