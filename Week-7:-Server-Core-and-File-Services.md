@@ -1,3 +1,5 @@
+# Network Setup in Week 7: 
+
 Current Machines:
 * Domain: savannah.local
   - Domain Admin: savannah.ciak-adm 
