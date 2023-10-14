@@ -1,6 +1,6 @@
 Current Machines:
 * Domain: savannah.local
-  - Domain Admin: savannah.ciak-adm | TimeToFight2023!
+  - Domain Admin: savannah.ciak-adm 
 * ad02-savannah
   - ad-assessment2-SYS-255-**03**-savannah.ciak
   - 10.0.5.6/24
@@ -18,7 +18,18 @@ New Machine:
 * fs01-savannah
   - fs01-SYS-255-02-savannah.ciak 
   - 10.0.5.8/24
-  - Initial Admin: Administrator | TimeToFight2023!
+  - Initial Admin Name: Administrator 
+
+***
+# Procedure of Week 7 Lab: Server Core and File Services
+
+## Creating a Share on the File Server with Authorized User/Groups
+
+## Group Policy and Mapping Network Drives
+
+
+***
+Other For Now:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/47ecf460-d4c7-452f-97d6-8f3b57d8d223)
 
