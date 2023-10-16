@@ -55,24 +55,37 @@ Now it's time to use the Active Directory's Server Manager.
   * Add the services above 
     * Similar process for adding the ADDS Roles and Features: [Procedure of Lab-02 | Server 2019, ADDS and DNS](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29#procedure-of-lab-02--server-2019-adds-and-dns )
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4d49bfe9-9130-4016-8bfd-a483434d65d5)
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e54ee24f-a8b3-4b71-9175-0eb0f4c1e3c3)
-* 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4d49bfe9-9130-4016-8bfd-a483434d65d5) ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e54ee24f-a8b3-4b71-9175-0eb0f4c1e3c3)
+> Right click on All Servers > Add Servers > type "fs" and click "find now" > select the file server hostname > After completion the all servers category should appear like the second image
 
 ## Creating a Share on the File Server with Authorized User/Groups
+
+* Open "Active Directory Users and Computers" in the tools section of the server manager on adds01-savannah
+* Click on savannah.local > right click > organizational unit > name it SYS255
+  - Click on SYS255 > right click > new > organizational unit (create one for Groups, Accounts, and Computers)
+  - Create users: bob, alice (due to issue later, my eventual alice user was named alice3). 
+  - Create group: Sales-Users and add alice
+  - [Group Policy and OU Notes from Week 5](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-5:-ADDS-and-Group-Policy#organization-units-ous)
+
+### Adding RSAT
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/73f800c5-50e5-4692-b49f-007d346e1e66)
+* On the ad02, use the "Add Roles and Features" option to add `RSAT` 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/f0e0db94-5472-4019-a7df-47e34ee6799a)
+* Select the options above for the previous direction. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/aa4512ac-6803-47f5-87d6-dafc002f87ab)
+* Run the following command in fs01-savannah in order to open the firewall on fs01-savannah to allow remote file server management. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b9664a01-2e1b-4cda-ace6-a9d8aca0c440) 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4cb2c0b0-981f-4a29-a39a-c72bb5c6fb36)
+* If all goes well, you should be able to remote access fs01-savannah's File Server Resource Manager from ad02-savannah. 
+
+### Create a new share on FS01 using Server Manager
 
 ## Group Policy and Mapping Network Drives
 
 Resources:
 * https://woshub.com/map-network-drives-shared-folders-gpo/
 * https://activedirectorypro.com/map-network-drives-with-group-policy/
-
-
-***
-Other For Now:
-
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/47ecf460-d4c7-452f-97d6-8f3b57d8d223)
-
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ff81ba58-b087-44cb-8e63-c1a19e9c94be)
-
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/81501c19-8fdb-4144-acc7-db733e4df43e)
