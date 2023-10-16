@@ -159,3 +159,11 @@ Resources:
 * https://activedirectorypro.com/map-network-drives-with-group-policy/
 
 ## Exploration of Mapping Network Drives
+
+I was confused as to what were were actually doing with a `mapped drive`, and what a `mapped drive` actually was. So, I did a bit of reading. 
+* "A mapped drive is just a shortcut to a drive that's `physically located on a different computer`. The shortcut on your computer looks just like one for a local hard drive (like the C drive) with its own letter assigned to it, and opens as if it were, `but all the files in the mapped drive are actually physically stored on another computer`. It's similar to a shortcut you may have on your desktop, like one used to open a picture file in your Pictures folder, but is instead used to access something from a different computer" (https://www.lifewire.com/what-is-a-mapped-drive-2625932). 
+  * This is how we created a mapped drive for the share file that we created on the Filer Server
+  * We can just create the share file, but this can be difficult to access if you did not memorize the file path. This is why mapping the share file to a "drive" can be very useful. 
+  * This implementation is best on a local network
+  * If the file server faults, other devices may not have access to important files. This is where redundancy would be useful as well. 
+
