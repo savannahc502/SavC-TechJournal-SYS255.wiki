@@ -82,10 +82,80 @@ Now it's time to use the Active Directory's Server Manager.
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4cb2c0b0-981f-4a29-a39a-c72bb5c6fb36)
 * If all goes well, you should be able to remote access fs01-savannah's File Server Resource Manager from ad02-savannah. 
 
+Remote Access Instructions: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/cdfe8b94-714f-4816-903a-f4b62d4d2e03)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c78c6a3f-ce8a-4e0c-83f7-e17b86cf6aa1)
+* Screenshots from @LPouliot
+
 ### Create a new share on FS01 using Server Manager
 
+> Note from Lab Instructions: "Note: An extremely common issue you’ll encounter in MS Window environments are the differences between Local Permissions vs. Share Permissions:" 
+> > "Local Permissions (also called NTFS Permissions): Permissions that are applied only Locally (and not Remotely) on the OS, and affects both Local (i.e. via keyboard) and Remote (i.e. via network) account access."
+> > "Share Permissions: Permissions that are applied only Remotely (and not Locally) to the OS, and affects only Remote (i.e. via network shares) account access."
+> > > "If both Shared & Local Permissions are set, then MOST RESTRICTIVE PERMISSION WINS. #LeastPriledgeRules. Decent [summary](https://blog.netwrix.com/2018/05/03/differences-between-share-and-ntfs-permissions/) here."
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c7dc8930-2cc4-4ff8-9a67-885fa7d10c39)
+* Choose the SMB Quick Share Option
+* Choose the fs01-savannah server, and leave the select by volumes options alone 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5c06ff25-869a-4b33-a6c2-0a17d408d6dc)
+* Create a share named Sales, & take note of the Local and Remote paths to the share
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5dee64fa-f034-410e-902f-16fd6b66863f)
+* Go to the customize settings > Share tab
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/92533b62-99a3-4105-b352-90db4452f3d8)
+* Remove the share for everyone and add Sales-Users with Full Control Access
+* Use the rest of the default settings
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/f8636487-cf42-4478-9ed1-4c55994c3b6f)
+* I had a lot of troubleshooting involved in the organizational unit part of this lab, which eventually I realized was caused by inaccurate usage of the more command. This is why many test files appear above. 
+  * I ran the `more` function incorrectly, as if I was running `echo`. This caused me to think that my alice accounts could write but couldn't read, which is why I test ran multiple accounts. Overall tip to self: `make sure to type and read commands correctly!`
+* hifromalice3.1 was created while logged in as alice3 (I had to make multiple alices during troubleshooting) on fs01-savannah, which means that alice3 has been given the correct permissions to access this file share via group permissions of Sales-Users. 
+  * The `echo` command demonstrates write permissions, and the more command demonstrates read permissions in the Sales directory of the File Server. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/82ba39a6-298b-49f1-9236-09a780ab5cf6)
+* In the picture above, the user bob is not a member of the Sales-Users group and therefore cannot access the fs01-savannah’s Sales share file. 
+
 ## Group Policy and Mapping Network Drives
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/2b0a34da-bb29-4b38-a05c-402c88560b94)
+* Go to `Group Policy Management` and expand the savannah.local forest
+* Right click the users folder under `SYS-255` and create a new GPO named "Sales Drive Access"
+  * When apply group-policies, the policy has to be created under the folder that the target user/group is a part of. 
+* Right click the new GPO and go to the edit settings
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/2f097ae8-f959-4235-b2f3-07a7ec0f7d37)
+* Expand User configuration > Preferences > Windows Settings > Drive Maps > Right Click New > Mapped Drive
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/adc2c3b5-c02a-4d17-a3ba-9dcda6e9e1d2)
+* Action: Update
+* Map the drive to the correct location (\\fs01-savannah\Sales)
+* Check Reconnect
+* Label the drive (Sales-User-Drive)
+* Drive Letter choice (S)
+* Select Show this drive and `apply + OK`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/501717a0-7375-46ca-b6f9-4850626dff9c)
+* Select "Run in logged-on user's security context" and "Item-level targeting"
+* Go to "targeting" > New Item > Select the appropriate option
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1044e90a-3d66-43b0-bd1a-5187cf4e4450)
+* In our case we want the "Security Group" option so we can add the "Sales-User" group 
+* On Command Prompt, run `gpupdate /force` on both the ad and the workstations that this new policy applies to. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/378aa547-c5c1-4ff3-a767-3604cc552a7b)
+* The screenshot above shows that alice3 is signed into the workstation, alice3 is a member of the Sales-Users security group,  the Sales Drive Access Group Policy is applied, and the mapped drive is accessible. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ee192f41-f3f7-47cb-9c17-cb5a73be7074)
+* alice3 is now able to access the contents of the Sales share folder via the S: drive. 
 
 Resources:
 * https://woshub.com/map-network-drives-shared-folders-gpo/
 * https://activedirectorypro.com/map-network-drives-with-group-policy/
+
+## Exploration of Mapping Network Drives
