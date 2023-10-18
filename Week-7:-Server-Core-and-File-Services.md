@@ -8,7 +8,7 @@ Current Machines:
   - 10.0.5.6/24
 * dhcp02-savannah
   - dhcp-assessment-SYS-255-02-savannah.ciak
-  - 10.0.5.4/24
+  - 10.0.5.33/24
 * wks02-savannah
   - wks-assessment-SYS-255-02-2-savannah.ciak
   - Client of DHCP, dynamic IPv4 addressing 
