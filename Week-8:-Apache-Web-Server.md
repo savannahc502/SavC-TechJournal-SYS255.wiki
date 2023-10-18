@@ -32,5 +32,19 @@ New Machine:
 * Launch [nmtui](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux#nmtui-application) and complete the above configurations
 * Also change the hostname to web01-savannah
 
-
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0686f95d-547d-4e2c-ac2c-60e7f381b907)
 * Restart the network with the `systemctl restart network`. After this command, when ifconfig is run, the new information will be available.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8e84b7e8-c88c-4096-a0b7-175b3367250a)
+* Run `useradd` savannah
+* Run `passwd` savannah and will out the password prompts
+* Run `usermod -aG wheel` savannah to add the new savannah to the admin ("wheel") group.
+* This is the local admin account now -- test sign in and pinging for connectivity. 
+  * [Setting up Users on CentOS](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux#setting-up-users-on-centos)
+
+Other Important Steps: 
+*  After all of this is completed, follow the steps in the procedure section of [Lab-02](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29#procedure-of-lab-02--server-2019-adds-and-dns) under "DNS and DNS Record Setup" and create the new host for the Foward Lookup Zone (remember to check off PTR as well). This is being done on the ad01-savannah device.
+* Secure SSH by disabling remote root login [SSH Login Lab](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Securing-SSH-Lab)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d04496a2-9819-4f18-bda5-0c75fc583027)
+* Test SSH Login by using PuTTY on the ADDS (I like using workstation because it's faster) and logging in as the privileged user on the web server. 
