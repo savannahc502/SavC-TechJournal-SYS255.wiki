@@ -27,7 +27,10 @@ New Machine:
 
 # Procedure of Apache Lab 08
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/a5c93a9a-f564-42a3-9abf-8cb1f76d2b61)
-* Launch the machine and use the default credentials (on canvas)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4678966f-4208-42db-8d16-eb47db749bb2)
+* Launch the machine and use the default credentials (on canvas) > `don't forget to change to manual`
 * Launch [nmtui](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-3%3A-Linux#nmtui-application) and complete the above configurations
 * Also change the hostname to web01-savannah
+
+
+* Restart the network with the `systemctl restart network`. After this command, when ifconfig is run, the new information will be available.
