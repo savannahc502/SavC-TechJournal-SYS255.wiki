@@ -89,7 +89,12 @@ Other Important Steps:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ffb4b1b8-db3c-48cb-8393-109349b3fc9d)
 * Before creating an index file, this is what appears when I run `cat` against `/etc/httpd/conf.d/welcome.conf`
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/68687e37-eb36-4f42-a592-a2734adb4182)
+* run `cd /var/www/html`
+* run `vi /var/www/html/index.html`
 
-* cd /var/www/html
-* vi /var/www/html/index.html
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e246a980-8599-4bca-90a6-69ebacdc0ebf)
+* The result is this -- test out by navigating to the server. 
+
+left off on PHP 
 
