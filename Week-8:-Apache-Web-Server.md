@@ -88,6 +88,7 @@ Other Important Steps:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ffb4b1b8-db3c-48cb-8393-109349b3fc9d)
 * Before creating an index file, this is what appears when I run `cat` against `/etc/httpd/conf.d/welcome.conf`
+* Go ahead and comment it all out
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/68687e37-eb36-4f42-a592-a2734adb4182)
 * run `cd /var/www/html`
