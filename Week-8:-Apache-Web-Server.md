@@ -53,3 +53,23 @@ Other Important Steps:
 * You can also test it using SSH through PowerShell 
 
 # Apache Installation and firewall-cmd configuration
+1. While SSH into web01-savannah, as root using `sudo -i`, run `yum install httpd`
+2. Add ports 80/tcp & 443/tcp to the firewall permanently
+   - [Configuring Firewall to Allow Incoming DHCP Requests](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-4%3A-DHCP#configuring-firewall-to-allow-incoming-dhcp-requests)
+   - [Oracle: 15.2 Installing the Apache HTTP Server](https://docs.oracle.com/en/operating-systems/oracle-linux/6/admin/install-apache.html)
+   - [RackSpace: Open ports in the Linux firewall to access POP and IMAP mail servers](https://docs.rackspace.com/docs/open-ports-in-the-linux-firewall-to-access-pop-and-imap-mail-servers)
+   - [LinuxConfig: How to open http port 80 in Redhat Linux using firewall-cmd](https://linuxconfig.org/how-to-open-http-port-80-on-redhat-7-linux-using-firewall-cmd)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/3a31e6a0-da7a-4615-95ee-6ba68f55db8c)
+* `firewall-cmd --add-port=80/tcp --permanent`
+* `firewall-cmd --add-port=443/tcp --permanent`
+* `firewall-cmd --reload`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d9892492-9d73-4592-9ccc-2e71cb5e4146)
+3. Enable and start the service if you have not already. If it has been enabled and started, go ahead and reset it (all from sudo still)
+   - `systemctl enable httpd`
+   - `systemctl start httpd`
+   - or `systemctl restart httpd`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/993a6a9d-350b-4eb1-8e6b-2618eac9c1af)
+4. Check the configurations with `firewall-cmd --list-all`
