@@ -90,4 +90,6 @@ Other Important Steps:
 * Before creating an index file, this is what appears when I run `cat` against `/etc/httpd/conf.d/welcome.conf`
 
 
+* cd /var/www/html
+* vi /var/www/html/index.html
 
