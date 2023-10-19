@@ -52,7 +52,7 @@ Other Important Steps:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c9db3fc0-19e1-4dc9-bea4-b12a62ff096c)
 * You can also test it using SSH through PowerShell 
 
-# Apache Installation and firewall-cmd configuration
+## Apache Installation and firewall-cmd configuration
 1. While SSH into web01-savannah, as root using `sudo -i`, run `yum install httpd`
 2. Add ports 80/tcp & 443/tcp to the firewall permanently
    - [Configuring Firewall to Allow Incoming DHCP Requests](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-4%3A-DHCP#configuring-firewall-to-allow-incoming-dhcp-requests)
