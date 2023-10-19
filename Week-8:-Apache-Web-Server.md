@@ -46,5 +46,8 @@ Other Important Steps:
 *  After all of this is completed, follow the steps in the procedure section of [Lab-02](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29#procedure-of-lab-02--server-2019-adds-and-dns) under "DNS and DNS Record Setup" and create the new host for the Foward Lookup Zone (remember to check off PTR as well). This is being done on the ad01-savannah device.
 * Secure SSH by disabling remote root login [SSH Login Lab](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Securing-SSH-Lab)
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d04496a2-9819-4f18-bda5-0c75fc583027)
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/f0a42040-dd8c-48d5-a82f-062189dac223)
 * Test SSH Login by using PuTTY on the ADDS (I like using workstation because it's faster) and logging in as the privileged user on the web server. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c9db3fc0-19e1-4dc9-bea4-b12a62ff096c)
+* You can also test it using SSH through PowerShell 
