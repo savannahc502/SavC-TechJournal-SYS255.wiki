@@ -66,10 +66,28 @@ Other Important Steps:
 * `firewall-cmd --reload`
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d9892492-9d73-4592-9ccc-2e71cb5e4146)
+
 3. Enable and start the service if you have not already. If it has been enabled and started, go ahead and reset it (all from sudo still)
    - `systemctl enable httpd`
    - `systemctl start httpd`
    - or `systemctl restart httpd`
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/993a6a9d-350b-4eb1-8e6b-2618eac9c1af)
+
 4. Check the configurations with `firewall-cmd --list-all`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4f4ff094-45bc-448d-b0d1-f09d457a6882)
+* Test that by showing wks browsing to web01 by hostname
+
+## Modifying the Apache Web Page
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/31bb7055-9bad-42a3-96c9-8b5560f11999)
+* Message to the administrators on the webpage 
+  - /var/www/html/.
+  - /etc/httpd/conf.d/welcome.conf
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ffb4b1b8-db3c-48cb-8393-109349b3fc9d)
+* Before creating an index file, this is what appears when I run `cat` against `/etc/httpd/conf.d/welcome.conf`
+
+
+
