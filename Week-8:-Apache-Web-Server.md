@@ -51,3 +51,5 @@ Other Important Steps:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c9db3fc0-19e1-4dc9-bea4-b12a62ff096c)
 * You can also test it using SSH through PowerShell 
+
+# Apache Installation and firewall-cmd configuration
