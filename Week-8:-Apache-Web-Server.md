@@ -114,6 +114,22 @@ Other Important Steps:
 
 **Lab Notes:** "We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts." 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/a0c02759-9299-4bd7-9eb1-e467b3655b88)
 * Since we are attempting to join a Linux CentOS machine to a Windows Active Directory
 * Remember that timezones must be consistent among all your devices, both Windows and Linux
 * `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+  - This installs realmd, the application used for domain joining
+  - The -y flag automatically answers yes to every install
+  - The other programs are dependencies for realmd
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/802e2fc9-855a-4a52-9ad2-c184e553b4f2)
+* Join the domain
+* `realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
+  - replace the domain names with your domain, and the admin account you're using 
+* `realm list` displays the confirmation of joining the domain. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5894849a-c8a8-4d7a-a000-4928e94dbece)
+* Check that it worked by logging in as the domain admin remotely to web01-savannah 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4eb022b0-e5e6-4cc5-851e-48c9748c7bb1)
+* You can also check the active directory to see that it has been added 
