@@ -109,3 +109,10 @@ Other Important Steps:
 * Type the above or something similar in the actual file and test it. 
   - Vi doesn't always love to work on the ad so I'll use the workstation to remote in sometimes, but the screenshot above is for deliverable purposes. 
   - I used https://www.w3schools.com/php/php_examples.asp to mess around with the PHP scripting
+
+## Linux Domain Join
+
+Lab Notes: "We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts." 
+
+* Since we are attempting to join a Linux CentOS machine to a Windows Active Directory
+* `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
