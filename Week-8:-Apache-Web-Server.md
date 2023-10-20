@@ -112,7 +112,8 @@ Other Important Steps:
 
 ## Linux Domain Join
 
-Lab Notes: "We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts." 
+**Lab Notes:** "We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts." 
 
 * Since we are attempting to join a Linux CentOS machine to a Windows Active Directory
+* Remember that timezones must be consistent among all your devices, both Windows and Linux
 * `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
