@@ -97,5 +97,15 @@ Other Important Steps:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e246a980-8599-4bca-90a6-69ebacdc0ebf)
 * The result is this -- test out by navigating to the server. 
 
-left off on PHP 
+## PHP (Hypertext Preprocessor) Scripting with Apache
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c7af6e3c-1526-4059-9159-c7d4a08d8adf)
+* Run `yum install -y php` while ssh in web01-savannah
+* `systemctl restart httpd` to save changes
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/9d755067-4e6c-48e9-9151-1b338d57827f)
+* run `vi /var/www/html/index.php` from `cd /var/www/html` to create the new file. 
+* Type the above or something similar in the actual file and test it. 
+  - Vi doesn't always love to work on the ad so I'll use the workstation to remote in sometimes, but the screenshot above is for deliverable purposes. 
+  - I used https://www.w3schools.com/php/php_examples.asp to mess around with the PHP scripting
