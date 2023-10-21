@@ -39,3 +39,4 @@ Resources:
 * https://httpd.apache.org/docs/current/mod/mod_log_config.html
 * https://httpd.apache.org/docs/2.4/logs.html
   - This one was especially helpful under "Common Log Format" 
+* https://httpd.apache.org/docs/2.4/rewrite/remapping.html
