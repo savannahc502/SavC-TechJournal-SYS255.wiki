@@ -12,3 +12,6 @@ Setup:
 
 Using OSINT and Research, I completed the table below to examine the fields of this log: 
  
+Resources:
+* https://www.loggly.com/ultimate-guide/apache-logging-basics/
+* https://httpd.apache.org/docs/current/mod/mod_log_config.html
