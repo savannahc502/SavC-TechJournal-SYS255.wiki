@@ -15,3 +15,5 @@ Using OSINT and Research, I completed the table below to examine the fields of t
 Resources:
 * https://www.loggly.com/ultimate-guide/apache-logging-basics/
 * https://httpd.apache.org/docs/current/mod/mod_log_config.html
+* https://httpd.apache.org/docs/2.4/logs.html
+  - This one was especially helpful under "Common Log Format" 
