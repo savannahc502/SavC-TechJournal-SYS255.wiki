@@ -28,7 +28,9 @@ Field Name | ?test=1 event (successful), so ID the log fields and their values |
 | 10. URL Referred to Requester | http://web01-savannah/?test=1 | -
 | 11. Browser Type | Mozilla 5.0 … | Mozilla 5.0 …
 
-The requested URL and HTPP status code sections are particularly interesting. I did not request /favicon.ico in the first test and the 404 error code was present, however, in the first test I was successful in reaching the file server’s webpage. This is likely due to the ending of the URL request I sent that read ?test=1, which isn’t the accurate location of the webpage, but my file server internally rewrote the URL. 
+> The requested URL and HTPP status code sections are particularly interesting. I did not request /favicon.ico in the first test and the 404 error code was present, however, in the first test I was successful in reaching the file server’s webpage. This is likely due to the ending of the URL request I sent that read ?test=1, which isn’t the accurate location of the webpage, but my file server internally rewrote the URL. 
+
+> The “-” means that nothing was returned for that field. 
 
 </div><br /><!--EndFragment-->
 </body>
