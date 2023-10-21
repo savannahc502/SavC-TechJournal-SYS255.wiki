@@ -11,6 +11,26 @@ Setup:
 * `tail -n 3 /var/log/httpd/access_log` will show the most recent three http requests that were logged, including the two tests we just conducted. 
 
 Using OSINT and Research, I completed the table below to examine the fields of this log: 
+<html><body>
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-494d9621-7fff-1ce2-c8f3-ee0fde65d4d4">
+
+Field Name | ?test=1 event (successful), so ID the log fields and their values | totallyexist.html event (unsuccessful), so ID the log fields and their values (some will be same; others not)
+-- | -- | --
+| 1. Requesting IP Address | 10.0.5.150 | 10.0.5.150
+| 2. Remote User | - | -
+| 3. Authenticated User | - | -
+| 4. Date and Time [day/month/year:hour:minute:second zone] | [21/Oct/2023:18:43:36 -0400] | [21/Oct/2023:18:44:20 -0400]
+| 5. HTTP Method | GET | GET
+| 6. Requested URL | /favicon.ico | /totallyexist.html
+| 7. HTTP Protocol Version | HTTP/1.1 | HTTP/1.1
+| 8. HTTP Status Code | 404 | 404
+| 9. Response Byte Size | 209 | 215
+| 10. URL Referred to Requester | http://web01-savannah/?test=1 | -
+| 11. Browser Type | Mozilla 5.0 … | Mozilla 5.0 …
+
+</div><br /><!--EndFragment-->
+</body>
+</html>
  
 Resources:
 * https://www.loggly.com/ultimate-guide/apache-logging-basics/
