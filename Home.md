@@ -38,8 +38,6 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 ## [[Week 7: Server Core and File Services]]
 
-[[SYS-255 Server Core and File Services Class Notes]]
-
 ## [[Week 8: Apache Web Server]]
 
 [[SYS-255 Apache Logging Assignment]]
