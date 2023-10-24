@@ -29,5 +29,6 @@ The Lab
   - A PowerShell primer that will be useful next week 
     - What does the presenter say at minute 4 that might cause contention among your cybersecurity faculty? 
 
+Lab Overview Notes: 
 * `Write-Host`: good for formatting, like an "enter" 
 * The Path Environment Variable is super important! -- `echo $PATH`
