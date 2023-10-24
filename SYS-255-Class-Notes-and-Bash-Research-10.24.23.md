@@ -32,7 +32,8 @@ Lab Overview Notes:
 # Further Bash Reading for Myself: 
 * https://www.freecodecamp.org/news/bash-scripting-tutorial-linux-shell-script-and-command-line-for-beginners/
   - _**Most of the info below is copied from here**_
-* What is Bash? 
+
+What is Bash? 
   - "A `bash script is a file containing a sequence of commands` that are executed by the bash program line by line. It allows you to perform a series of actions, such as navigating to a specific directory, creating a folder, and launching a process using the command line. By saving these commands in a script, you can repeat the same sequence of steps multiple times and execute them by running the script." 
 * Difference Between Bash and Shell? 
   - The terms `"shell" and "bash" are used interchangeably`. But there is a subtle difference between the two.
@@ -49,6 +50,8 @@ command [OPTIONS] arguments
 ```
 #!/bin/bash
 ```
+
+***
 
 Example of Creating a Bash File:
 * Create a file named run_all.sh using the `vi command`. You can use any editor of your choice.
@@ -69,6 +72,8 @@ Example of Creating a Bash File:
 * Line #4: We want the user to enter a valid path.
 * Line #5: The read command reads the input and stores it in the variable the_path.
 * Line #8: The ls command takes the variable with the stored path and displays the current files and folders.
+
+***
 
 Making the Bash Executable
 * To make the script executable, assign execution rights to your user using this command:
@@ -146,6 +151,8 @@ else
 fi
 ```
 
+***
+
 Example of if/else Script to determine if a number is positive, negative, or zero:
 ```
 #!/bin/bash
@@ -161,6 +168,8 @@ else
   echo "$num is zero"
 fi
 ```
+
+***
 
 While Loop that iterates 10 Times Example:
 ```
