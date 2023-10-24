@@ -101,7 +101,7 @@ Here is a list of some of the most commonly used bash commands:
 * history: Show a list of previously executed commands.
 * ps: Display information about running processes.
 
-# Conditional statements (if/else) in Bash
+# Conditional Statements and Loops in Bash
 * Expressions that produce a boolean result, either true or false, are called conditions. There are several ways to evaluate conditions, including if, if-else, if-elif-else, and nested conditionals.
 * Formatting Syntax: 
 ```
