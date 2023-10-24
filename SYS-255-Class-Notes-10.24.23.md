@@ -101,6 +101,37 @@ Here is a list of some of the most commonly used bash commands:
 * history: Show a list of previously executed commands.
 * ps: Display information about running processes.
 
+## Bash Input
+1. Reading the user input and storing it in a variable
+   - We can read the user input using the `read command`:
+```
+#!/bin/bash
+echo "Today is " `date`
+
+echo -e "\nenter the path to directory"
+read the_path
+
+echo -e "\nyour path has the following files and folders: "
+ls $the_path
+```
+
+2. Reading from a file
+   - This code reads each line from a file named input.txt and prints it to the terminal.
+```
+while read line
+do
+  echo $line
+done < input.txt
+```
+
+3. Command line arguments
+   - In a bash script or function, $1 denotes the initial argument passed, $2 denotes the second argument passed, and so forth.
+   - This script takes a name as a command-line argument and prints a personalized greeting: 
+```
+#!/bin/bash
+echo "Hello, $1!"
+```
+
 ## Conditional Statements and Loops in Bash
 * Expressions that produce a boolean result, either true or false, are called conditions. There are several ways to evaluate conditions, including if, if-else, if-elif-else, and nested conditionals.
 * Formatting Syntax: 
