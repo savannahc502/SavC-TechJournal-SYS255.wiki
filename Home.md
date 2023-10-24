@@ -42,6 +42,10 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 Apache Logging Assignment]]
 
+## [[Week 9: Bash & DHCP Windows]] 
+
+[[SYS-255 Class Notes 10.24.23]]
+
 ***
 # Useful Links: 
 
