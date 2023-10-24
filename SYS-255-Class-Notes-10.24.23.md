@@ -6,7 +6,7 @@ What is Bash?
 * Bourne Again Shell 
 * Analogous to the Windows CMD. It is a Command Line Interpreter (CLI) that is meant to implement the POSIX standard. 
 * Written in 1989, to replace Bourne Shell created in 1976
-* **Default** shell for most "nix operating systems, though there are others like: ksh, zsh, csh, etc." 
+* **_Default_** shell for most "nix operating systems, though there are others like: ksh, zsh, csh, etc." 
 
 Why is It Important? 
 * The native interface into multiple types of server operating systems and network/security appliances. 
