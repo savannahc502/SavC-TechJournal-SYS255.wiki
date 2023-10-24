@@ -1,4 +1,4 @@
-What is Bash?
+# What is Bash?
 * Bourne Again Shell 
 * Analogous to the Windows CMD. It is a Command Line Interpreter (CLI) that is meant to implement the POSIX standard. 
 * Written in 1989, to replace Bourne Shell created in 1976
@@ -29,9 +29,9 @@ Lab Overview Notes:
 * `Write-Host`: good for formatting, like an "enter" 
 * The Path Environment Variable is super important! -- `echo $PATH`
 
-Further Reading for Myself: 
+# Further Bash Reading for Myself: 
 * https://www.freecodecamp.org/news/bash-scripting-tutorial-linux-shell-script-and-command-line-for-beginners/
-  - Most of the info below is copied from here
+  - _**Most of the info below is copied from here**_
 * What is Bash? 
   - "A `bash script is a file containing a sequence of commands` that are executed by the bash program line by line. It allows you to perform a series of actions, such as navigating to a specific directory, creating a folder, and launching a process using the command line. By saving these commands in a script, you can repeat the same sequence of steps multiple times and execute them by running the script." 
 * Difference Between Bash and Shell? 
@@ -83,7 +83,7 @@ chmod u+x run_all.sh
   * bash run_all.sh
   * ./run_all.sh
 
-# Basic Bash commands (echo, read, etc.)
+## Basic Bash commands (echo, read, etc.)
 Here is a list of some of the most commonly used bash commands:
 * cd: Change the directory to a different location.
 * ls: List the contents of the current directory.
@@ -101,7 +101,7 @@ Here is a list of some of the most commonly used bash commands:
 * history: Show a list of previously executed commands.
 * ps: Display information about running processes.
 
-# Conditional Statements and Loops in Bash
+## Conditional Statements and Loops in Bash
 * Expressions that produce a boolean result, either true or false, are called conditions. There are several ways to evaluate conditions, including if, if-else, if-elif-else, and nested conditionals.
 * Formatting Syntax: 
 ```
