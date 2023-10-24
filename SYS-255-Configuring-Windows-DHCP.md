@@ -20,6 +20,9 @@ Current Machines:
 
 # DHCP IS DOWN! COME ON BOBBY!
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e0b2f656-f6a4-43a5-a03f-1e17359641db)
+> Here is the Lab "Ticket" 
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/f14cc9a3-4318-497d-9ea3-f7b051261e11)
 * First, give the workstation a static IP address so that it can function without the DHCP temporarily. Workstation is the only DHCP client right now. 
 
