@@ -44,7 +44,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 ## [[Week 9: Bash & DHCP Windows]] 
 
-[[SYS-255 Class Notes 10.24.23]]
+[[SYS 255 Class Notes and Bash Research 10.24.23]]
 
 ***
 # Useful Links: 
