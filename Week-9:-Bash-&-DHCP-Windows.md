@@ -102,3 +102,8 @@ _Cleaning up the Output Using `GREP`:_
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4148b9fa-61cd-4f4d-aaa3-9afcd9449d38)
 
+***
+
+Documentation on the /etc/passwd file: https://linux.die.net/man/5/passwd
+
+
