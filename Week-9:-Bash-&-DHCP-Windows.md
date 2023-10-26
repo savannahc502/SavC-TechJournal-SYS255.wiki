@@ -137,4 +137,4 @@ for i in $(seq 1 10); do echo num:$i; done
 
 ***
 
-_**New Goal**_: Conver the script above and ping 193.168.1-10 using echo and ping command on the following line. Challenge: filter out the failed pings. 
+_**New Goal**_: Convert the script above and ping 193.168.1-10 using echo and ping command on the following line. Challenge: filter out the failed pings. 
