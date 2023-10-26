@@ -75,3 +75,30 @@ readable by all users/groups."
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/07274450-6f15-40e2-9fd2-3ff6d06db058)
 * Envoke bash using the command `bash`
 * Specify the file `info.sh` and you'll get the output above. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/802fb306-7eab-4bef-b005-3fbb2718861a)
+* The most common thing to do instead of evoking bash is to change the file permissions to the executable for the current user and leverage the shebang line in the actual script. 
+  - Note: in order to execute a file, the file must have the executable flag set. The call to the script must be prepended with `./` in order to execute in the current directory. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/53a043b1-cfc9-4944-a255-1d2897914e29)
+* `touch` creates a new file
+  * Overall: creates an empty file called "TestScript.sh" using `touch` and lists the details using `ls -la`
+* `chmod 744 TestScript.sh`
+  - `chmod`: change the permissions 
+  - `744 `: permission code. Grants read (4), write (2), and execute (1) permissions to the owner of the file, read (4) permissions to the group, and read (4) permissions to others. The total is 744.
+
+# A Parsing Script
+This lab example will usethe /etc/group and /etc/passwd files. First, follow the /etc/group example, and then extend the example to do similar things with the /etc/passwd file.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4d472c7f-9865-4c2b-9b99-82e8ec57f13c)
+* `awk -F '[:]'`
+  - `awk` is used as formatting with additional flags, like `-F`
+  - `-F [:]` tells `awk` to use a colon to separate fields
+* `{}` curly brackets define the program/commands that will be the fields printed in the customized format (the colon from above) 
+  - '{ print "group:" $1, " groupid:" $3 " members:" $4 }' will print the labels with the first, third, and fourth fields
+
+# Pipelining with | 
+_Cleaning up the Output Using `GREP`:_
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4148b9fa-61cd-4f4d-aaa3-9afcd9449d38)
+
