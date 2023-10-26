@@ -17,6 +17,7 @@
   - `hostname` command to display the PC name 
   - `Write-Host ;` for a blank line 
 
+*** 
 
 **Bash Scripting While SSH**
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b28d31af-38e8-43ab-9532-3718e880feeb)
@@ -45,3 +46,32 @@ home directory.
     - Unlike Windows, `Linux hidden files are those files that have a leading period (".")`. To see
 these files, enter `ls -la`
       - These files are "hidden" because they will not be displayed when the `ls` command is run. 
+
+***
+
+**Bash Shortcuts**
+
+_Tab Completion_
+* Using the tab key on the keyboard allows you to quickly complete commands, file names, directories, and other elements. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d2daec46-6cca-4e83-8bc1-119a24fe6587)
+* Here, if you type `cd /usr/share/fire` and then hit tab, it will autofill the rest of the directory path. 
+* Use `pwd` to display the path
+* Use `cd -` to go back to the previous path. 
+
+_Use Up and Down Arrows for Previous Commands_
+
+_`history` Command to See Previous Commands List_
+* BIG Vulnerability
+* Note: "Things like MySQL, Python, and some other services store some info in .history files.
+It’s best to clear them regularly on a production server or chmod them in a way they are not
+readable by all users/groups."
+
+# Testing Out Writing Bash Script
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/844918f6-5e7b-4cc9-9bdc-b9624d7a0116)
+* enter `vi info.sh` to create a new file and begin editing in the home directory of savannah user
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/07274450-6f15-40e2-9fd2-3ff6d06db058)
+* Envoke bash using the command `bash`
+* Specify the file `info.sh` and you'll get the output above. 
