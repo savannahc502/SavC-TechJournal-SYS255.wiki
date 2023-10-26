@@ -122,7 +122,17 @@ Installing tree: `yum install tree`
   - the `-p` flag is used to create parent directories if they do not exist, like the `bashstuff/` that follows
     - This command would not work without this flag since the bashstuff/ parent directory does not exist before this. 
 * `{dira,dirb,dirc}` is the `brace extension`. This specifies that three directories should be created in the `bashstuff/` parent directory.
-* `/sub1/sub2` creates a sub directory within each of the above directories, and another sub directory inside of the first. 
+* `/sub1/sub2` creates a subdirectory within each of the above directories, and another sub directory inside of the first. 
 
 # Loops
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/20196d1f-034d-41c8-82d2-37e96998a343)
+* Was given this code in the lab. 
+* This loops through the integers 1-10 and returns the values while prefixing each value with "num:". 
+
+Note: If this was a one liner, the script would be typed in using semicolons to separate each line, like so: 
+```
+for i in $(seq 1 10); do echo num:$i; done
+```
+
+New Goal: Conver the script above and ping 193..168.1-10 using echo and ping command on the following line. Challenge: filter out the failed pings. 
