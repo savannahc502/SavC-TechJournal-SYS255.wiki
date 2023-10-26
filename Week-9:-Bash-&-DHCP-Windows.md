@@ -110,3 +110,19 @@ Documentation on the /etc/passwd file: https://linux.die.net/man/5/passwd
 * The goal was to complete a similar search to the example above, but for the /etc/passwd file focusing on the name, uid, gid, directory and shell fields.
 * I created the script in a file named parsingpswd
 * The `grep -v` command can be used to exclude certain text, like "nologin" 
+
+
+# Brace Expansion
+
+Installing tree: `yum install tree`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/dc890a0a-e692-484d-952b-965accacaa0e)
+* Curly braces { } can be used in common commands to execute multiple commands at the same time.
+* `mkdir` is used to make the new directory
+  - the `-p` flag is used to create parent directories if they do not exist, like the `bashstuff/` that follows
+    - This command would not work without this flag since the bashstuff/ parent directory does not exist before this. 
+* `{dira,dirb,dirc}` is the `brace extension`. This specifies that three directories should be created in the `bashstuff/` parent directory.
+* `/sub1/sub2` creates a sub directory within each of the above directories, and another sub directory inside of the first. 
+
+# Loops
+
