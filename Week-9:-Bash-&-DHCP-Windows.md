@@ -135,4 +135,6 @@ Note: If this was a one liner, the script would be typed in using semicolons to 
 for i in $(seq 1 10); do echo num:$i; done
 ```
 
-New Goal: Conver the script above and ping 193..168.1-10 using echo and ping command on the following line. Challenge: filter out the failed pings. 
+***
+
+_**New Goal**_: Conver the script above and ping 193..168.1-10 using echo and ping command on the following line. Challenge: filter out the failed pings. 
