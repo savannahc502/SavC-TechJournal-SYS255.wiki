@@ -1,4 +1,35 @@
 [SYS 255 Class Notes and Bash Research 10.24.23](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Class-Notes-and-Bash-Research-10.24.23)
 
 # Bash Scripting Lab
+**Introduction**: `Bourne Again Shell (Bash)` engages you either interactively (engages you, the user, for input), or through the use of a script (run and done). We will be practicing scripting in this lab. 
 
+**Powershell Scripting:** 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/8845782c-a5de-4748-bc88-544e9ec68528)
+* This is on wks02-savannah, a Windows OS PowerShell. 
+* This demonstrates a PowerShell script -- a series of commands to display information. 
+  - `Write-Host` allows text to be displayed on the console 
+  - `;` is used to separate commands on a single line. This combined with the above command makes a blank line.
+  - `Write-Host "Who is logged in atm?"` displays the string text
+  - `whoami` command to display username path
+  - `Write-Host ;` for a blank line 
+  - `echo "Which OS is this on atm"` displays the string text (another method in doing so compared to `Write-Host`) 
+  - `hostname` command to display the PC name 
+  - `Write-Host ;` for a blank line 
+
+
+**Bash Scripting While SSH**
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b28d31af-38e8-43ab-9532-3718e880feeb)
+* `echo` will print string text to the screen, with `;` creating a new line. Simply using `echo ;` will print an empty line, which is good for formatting. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1e54a8a9-4925-4e82-a6e8-63ef2c029ade)
+* `echo $PATH` 
+  - The Path Environment Variable is very important. It tells your Bash interpreter, which directories
+to scan for applications that match your command.
+  - This means that if the program is in one of these folders, you can run in just by typing the name without having to specify the entire folder path. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d04dd169-ebde-42d8-b6fa-0fd1d934e383)
+* `env` 
+* This command will display all of the available `environment variables`
+  - https://www.youtube.com/watch?v=QWNLmIfdRng
+    - "environment variables are a set of dynamic named values stored within the system that is used by applications. These variables allow you to customize how specific applications and services behave with the system. Each variable contains a name and an associated value. Usually, the name is in UPPER CASE, and the values are, of course, case-sensitive." 
