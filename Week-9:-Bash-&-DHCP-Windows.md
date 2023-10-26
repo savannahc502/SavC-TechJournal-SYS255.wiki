@@ -39,8 +39,9 @@ to scan for applications that match your command.
 * If you want to modify the path for all users, then you would do so in a file in /etc. If you are just
 changing the user's specific environment, then you would do it in configurations located in their
 home directory.
-* https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
-  - The hidden files .bash_profile and .bashrc are the user specific configuration files in the user's
+  - https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
+    - The hidden files .bash_profile and .bashrc are the user-specific configuration files in the user's
 home directory.
-  - Unlike Windows, `Linux hidden files are those files that have a leading period (".")`. To see
+    - Unlike Windows, `Linux hidden files are those files that have a leading period (".")`. To see
 these files, enter `ls -la`
+      - These files are "hidden" because they will not be displayed when the `ls` command is run. 
