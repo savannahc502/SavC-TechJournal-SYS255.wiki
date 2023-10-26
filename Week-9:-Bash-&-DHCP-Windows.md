@@ -106,4 +106,7 @@ _Cleaning up the Output Using `GREP`:_
 
 Documentation on the /etc/passwd file: https://linux.die.net/man/5/passwd
 
-
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/52f37053-7716-414b-b5f7-8ae25e90cc9a)
+* The goal was to complete a similar search to the example above, but for the /etc/passwd file focusing on the name, uid, gid, directory and shell fields.
+* I created the script in a file named parsingpswd
+* The `grep -v` command can be used to exclude certain text, like "nologin" 
