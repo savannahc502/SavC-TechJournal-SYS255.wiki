@@ -161,3 +161,5 @@ _**New Goal**_: Create an nslookup script (nslu.sh) that provides just the DNS n
 
 _**New Goal**_: Modify one of the previous scripts to take an input parameter (perhaps a network prefix).
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/417e9e08-e196-40d4-bbc9-07b1938410d1)
+
