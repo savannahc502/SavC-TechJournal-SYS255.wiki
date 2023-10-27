@@ -139,6 +139,8 @@ echo "Hello, $1!"
 
 ## Conditional Statements and Loops in Bash
 * Expressions that produce a boolean result, either true or false, are called conditions. There are several ways to evaluate conditions, including if, if-else, if-elif-else, and nested conditionals.
+* ALWAYS REMEMBER THE DO AND DONES FOR LOOPS
+
 * Formatting Syntax: 
 ```
 if [[ condition ]];
