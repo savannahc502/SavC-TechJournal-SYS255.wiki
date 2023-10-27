@@ -163,3 +163,7 @@ _**New Goal**_: Modify one of the previous scripts to take an input parameter (p
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/417e9e08-e196-40d4-bbc9-07b1938410d1)
 
+# Basic Input Parameters: nmap 
+`sudo yum install nmap`
+
+_**New Goal**_: Install nmap and create a bash script that will ask for user input on nmap parameters (hint: look up command switches for nmap parameters), and then execute those parameters after nmap is installed. Run an nmap quick scan against the 10.0.5.0/24 network.
