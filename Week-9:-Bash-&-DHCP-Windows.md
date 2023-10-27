@@ -145,3 +145,7 @@ Output of pingsweeper.sh:
 Syntax of pingsweeper.sh: 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/39baa9bb-547b-4977-9b47-553732d6230a)
 * https://superuser.com/questions/914856/display-all-output-but-highlight-search-matches
+
+***
+_**New Goal**_: Create an nslookup script (nslu.sh) that provides just the DNS names for those systems found. Use your Virtual LAN address space this time 10.0.5.x.
+* https://stackoverflow.com/questions/32482421/bash-seq-to-produce-two-separate-sequences-of-numbers-in-a-for-loop
