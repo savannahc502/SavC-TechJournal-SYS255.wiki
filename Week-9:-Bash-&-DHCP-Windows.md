@@ -156,3 +156,8 @@ _**New Goal**_: Create an nslookup script (nslu.sh) that provides just the DNS n
 
 # Basic Input Parameters
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0cca9d95-60d9-4c30-8693-b3534b22a859)
+* Take this example from the lab and notice how $1 and $2 create search parameters that are required inputs to run this script. 
+
+_**New Goal**_: Modify one of the previous scripts to take an input parameter (perhaps a network prefix).
+
