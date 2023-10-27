@@ -149,3 +149,10 @@ Syntax of pingsweeper.sh:
 ***
 _**New Goal**_: Create an nslookup script (nslu.sh) that provides just the DNS names for those systems found. Use your Virtual LAN address space this time 10.0.5.x.
 * https://stackoverflow.com/questions/32482421/bash-seq-to-produce-two-separate-sequences-of-numbers-in-a-for-loop
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/65ee4f5b-40a0-4793-8186-a9b546ade222)
+
+***
+
+# Basic Input Parameters
+
