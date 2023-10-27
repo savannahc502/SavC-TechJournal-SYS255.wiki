@@ -144,3 +144,4 @@ Output of pingsweeper.sh:
 
 Syntax of pingsweeper.sh: 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/39baa9bb-547b-4977-9b47-553732d6230a)
+* https://superuser.com/questions/914856/display-all-output-but-highlight-search-matches
