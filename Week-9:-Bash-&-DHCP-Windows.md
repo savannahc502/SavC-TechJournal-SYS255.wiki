@@ -138,3 +138,9 @@ for i in $(seq 1 10); do echo num:$i; done
 ***
 
 _**New Goal**_: Convert the script above and ping 193.168.1-10 using echo and ping command on the following line. Challenge: filter out the failed pings. 
+
+Output of pingsweeper.sh: 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b59ac89b-7aec-453d-acfd-0e9018cf056a)
+
+Syntax of pingsweeper.sh: 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/39baa9bb-547b-4977-9b47-553732d6230a)
