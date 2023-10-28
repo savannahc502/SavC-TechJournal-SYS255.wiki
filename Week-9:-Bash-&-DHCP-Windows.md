@@ -163,7 +163,20 @@ _**New Goal**_: Modify one of the previous scripts to take an input parameter (p
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/417e9e08-e196-40d4-bbc9-07b1938410d1)
 
-# Basic Input Parameters: nmap 
+# Basic Input Parameters with Variables: nmap 
 `sudo yum install nmap`
 
 _**New Goal**_: Install nmap and create a bash script that will ask for user input on nmap parameters (hint: look up command switches for nmap parameters), and then execute those parameters after nmap is installed. Run an nmap quick scan against the 10.0.5.0/24 network.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/df1d0cec-da35-4feb-8b9f-ecb36b07cac8)
+* Using the `read` command to take user input
+* 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/63ce1945-d0ee-43f5-a4ca-b6c9ee95050f)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/2e979d35-db4e-47dd-9cb4-2b74cfc7a6dc)
+
+Resources: 
+* [SEC110 Nmap Lab](https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/SEC-110_Fall22#week-3-introduction-to-nmap)
+* https://www.cbtnuggets.com/blog/certifications/security/nmap-flags-what-they-are-when-to-use-them
+* https://www.digitalocean.com/community/tutorials/nmap-switches-scan-types
