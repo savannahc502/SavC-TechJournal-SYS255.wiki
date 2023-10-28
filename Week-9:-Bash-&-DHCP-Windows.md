@@ -170,7 +170,7 @@ _**New Goal**_: Install nmap and create a bash script that will ask for user inp
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/df1d0cec-da35-4feb-8b9f-ecb36b07cac8)
 * Using the `read` command to take user input
-* 
+* [GitHub Notes on the Read Command](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Class-Notes-and-Bash-Research-10.24.23#bash-input)
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/63ce1945-d0ee-43f5-a4ca-b6c9ee95050f)
 
