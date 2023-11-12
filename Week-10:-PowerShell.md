@@ -10,4 +10,21 @@
 * Microsoft PowerShell Documentation: https://docs.microsoft.com/en-us/powershell
   * Champlain also has many textbook resources on the library page
 
+***
 
+# PowerShell aliases and looping 
+* Linux bash shortcuts and commands like ls, pwd, cd ~, history will all work on Windows since they are aliases. However, Powershell is still an object-oriented scripting language. To access the path string from the environment object, note the first command in the illustration: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/3eab61d4-67c9-4d3d-822e-615fb307b3a8)
+
+We can change how we call the $env:path using aliases. See the below scripting: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/ccc2bc30-c235-4333-a30d-da2c82a310c6)
+* The above code sequence shows assignment of the $env:Path string to the $mypath variable, followed by the conversion of that path to an array using the split operator. Once we have the array, we loop through it using the Foreach method.
+  - PowerShell loops start with `foreach` and then an argument for the objects > (foreach ($something in $something))
+    - All commands that you want to be applied to the loop then are contained in {} 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/fe499cdc-8007-4eae-a3aa-871ff0753c45)
+* Use the `alias` command to search for PowerShell/Bash pairings 
+
+***
