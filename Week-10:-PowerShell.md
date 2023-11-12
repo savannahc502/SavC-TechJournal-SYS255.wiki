@@ -28,3 +28,7 @@ We can change how we call the $env:path using aliases. See the below scripting:
 * Use the `alias` command to search for PowerShell/Bash pairings 
 
 ***
+# Setting an Alias in PowerShell
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/05b3680b-aee1-484e-8d65-47f74eb265f4)
+* `Set-Alias -Name [name] -value [equivalent powershell cmdlet]`
