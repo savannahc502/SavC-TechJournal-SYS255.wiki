@@ -32,3 +32,10 @@ We can change how we call the $env:path using aliases. See the below scripting:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/05b3680b-aee1-484e-8d65-47f74eb265f4)
 * `Set-Alias -Name [name] -value [equivalent powershell cmdlet]`
+
+Another example of my own creation:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c2524f68-2b76-41ee-b3a4-67442628fe36)
+
+*** 
+# Scripting in PowerShell
