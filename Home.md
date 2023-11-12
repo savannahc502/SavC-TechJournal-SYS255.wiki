@@ -48,9 +48,9 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS 255 Configuring Windows DHCP]]
 
-# [[Week 10: PowerShell]]
+## [[Week 10: PowerShell]]
 
-# Week 11: Linux
+## [[Week 11: Linux]]
 
 [[SYS 255 Linux Assessment Notes]]
 
