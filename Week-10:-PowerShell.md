@@ -81,5 +81,16 @@ Another example of my own creation:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0d0cb04c-b39c-4fc2-a712-7131e1017ac8)
 * `Invoke-Command -ComputerName name -ScriptBlock { command(s) }` allows you to execute a command remotely without using an interactive session. 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/f3a4938e-9bb6-4635-959b-63dbf251f530)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/bfd61867-d42d-4bf9-89ec-662ae5081a65)
+
+
 ***
 # Using PowerShell to Add Domain Users and Groups
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/51eb4f42-08c7-4bea-b42c-e74fcae5e53a)
+* 
+
+Resources:
+* https://blog.netwrix.com/2018/06/07/how-to-create-new-active-directory-users-with-powershell/
