@@ -74,3 +74,12 @@ Another example of my own creation:
 ***
 
 # Remote PowerShell
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0d5e9d65-5eea-4723-a8c7-ce54552b8473)
+* Powershell can be invoked remotely using `Enter-PSSession -ComputerName computername`. This will launch an interactive session. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0d0cb04c-b39c-4fc2-a712-7131e1017ac8)
+* `Invoke-Command -ComputerName name -ScriptBlock { command(s) }` allows you to execute a command remotely without using an interactive session. 
+
+***
+# Using PowerShell to Add Domain Users and Groups
