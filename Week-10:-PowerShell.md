@@ -70,3 +70,7 @@ Another example of my own creation:
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/69362f41-4b20-44d3-81cc-865948e2d347)
 * `Resolve-DnsName servername -type typeflag | Select-Object Name, IPAddress`
+
+***
+
+# Remote PowerShell
