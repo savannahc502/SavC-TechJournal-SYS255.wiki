@@ -40,3 +40,18 @@ Another example of my own creation:
 
 *** 
 # Scripting in PowerShell
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/9b000414-8ddf-4385-aec7-31bce643eae4)
+* `mkdir` to create the scripting directory
+* `cd` to enter the directory
+* **`notepad` to edit a file in that directory**
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/15e9bb9c-4d60-4a01-98b8-0ffaa2f3dd2d)
+* Testing output of the servers.txt file
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/b515d3da-fd5d-4810-926c-93509cd39ae4)
+* The `Set-Execution-Context` command shown above allows current users to run local scripts and digitally signed remote scripts. This is analogous to chmod +x on Linux for all the user's Powershell scripts.
+* Running servers.ps1 with `.\` calls upon the servers.txt file. 
+  - `$Variable=Get-Content .\path\filename.txt` passes content from a file to a variable
+
+
