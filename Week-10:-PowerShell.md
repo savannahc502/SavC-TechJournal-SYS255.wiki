@@ -85,8 +85,10 @@ Another example of my own creation:
 # Enabling Remote PowerShell
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/f3a4938e-9bb6-4635-959b-63dbf251f530)
+* In order to enable remote PowerShell capabilities on wks02-savannah, I first had to run `Enable-PSRemoting -Force` in **_PowerShell Administrator_** on wks02-savannah. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/bfd61867-d42d-4bf9-89ec-662ae5081a65)
+* After running that command, I was able to enter a remote interactive session from ad02-savannah to wks02-savannah via the typical `Enter-PSSession` command – the above screenshot shows the success of that.
 
 Resources:
 * https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/08-powershell-remoting?view=powershell-7.3
@@ -95,7 +97,11 @@ Resources:
 # Using PowerShell to Add Domain Users and Groups
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/51eb4f42-08c7-4bea-b42c-e74fcae5e53a)
-* 
+*  I used PowerShell on ad01-savannah (running as administrator) to create the new user “test1.” I then created the new Global Security group “testers” and assigned test1 to be the sole member. I then ran a fourth command to demonstrate that testers were now a legitimate group and that the member of that group was only test1 (the output of this fourth command is in the orange box).
+* `New-ADUser -Name "insertname" -SamAccountName "insertname" -UserPrincipalName "username@domain" -AccountPassword(Read-Host -AsSecureString "placeholder") -Enabled $true -PassThru`
+* `New-ADGroup -Name "insertgroupname" -GroupScope Global -GroupCategory Security -PassThru`
+* `Add-ADGroupMember -Identity "groupname" -Members "username"`
+* `Get-ADGroup -Identity "groupname" ; Get-ADGroupMember -Identity "groupname"`
 
 Resources:
 * https://blog.netwrix.com/2018/06/07/how-to-create-new-active-directory-users-with-powershell/
