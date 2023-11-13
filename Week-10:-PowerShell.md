@@ -54,4 +54,11 @@ Another example of my own creation:
 * Running servers.ps1 with `.\` calls upon the servers.txt file. 
   - `$Variable=Get-Content .\path\filename.txt` passes content from a file to a variable
 
+***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/5a83833d-1cef-4a2e-a54e-d482b4398d93)
+* I then updated the above script using my own knowledge of Bash and PowerShell to ping each of the addresses one time automatically as the servers.ps1 file was called. 
+
+***
+# PowerShell Parameters
 
