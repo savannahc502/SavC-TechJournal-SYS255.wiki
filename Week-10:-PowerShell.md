@@ -62,3 +62,11 @@ Another example of my own creation:
 ***
 # PowerShell Parameters
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/1471e3c6-0045-475d-8074-c58cda32cb5b)
+* I altered the servers.ps1 file to take in parameters.
+  - Almost forgot the `Get-Content` to read the file as test!
+* When setting a parameter in PowerShell, you use the `param([datatype] $variablename))` syntax
+  - This means that when the script is called, the parameter must be called like `.\scriptname.ps1 -parametername parameter value`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/69362f41-4b20-44d3-81cc-865948e2d347)
+* `Resolve-DnsName servername -type typeflag | Select-Object Name, IPAddress`
