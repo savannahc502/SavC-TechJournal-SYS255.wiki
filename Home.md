@@ -52,6 +52,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 ## [[Week 11: Linux]]
 
+## [[Week 12: Automation]]
 
 ***
 # Useful Links: 
