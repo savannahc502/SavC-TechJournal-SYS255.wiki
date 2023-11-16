@@ -12,6 +12,10 @@ For each new CentOS Box:
   * 10.0.5.2 Gateway
   * 10.0.5.6 DNS
   * Hostname 
+    * 10.0.5.70 (hostname: clone1)
+    * 10.0.5.71 (hostname: clone2)
+    * 10.0.5.72 (hostname: clone3)
+      * all /24
   * systemctl restart network
 * Add named privileged user 
   * Run useradd savannah
