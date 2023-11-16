@@ -30,6 +30,8 @@ _**Testing Connectivity Using SSH**_
 
 ***
 
+**_Setting up PSSH_**
+
 On Clone 1: 
 * `sudo yum install epel-release`
 * `sudo yum install pssh`
