@@ -66,3 +66,64 @@ When a public key is copied via ssh-copy-id, it shows up on the remote system as
 
 **_ssh-agent_**
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e704ffe1-f932-4919-ae98-15e5ac37ef62)
+* _**Only lasts for the current session**_
+```
+eval `ssh-agent`
+ssh-add -t 1h
+```
+
+***
+
+**_/etc/sudoers_**
+
+On both clone2 and clone3, adjust /etc/sudoers so that the highlighted line is uncommented:
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/2903e306-7a55-473f-9483-f142724584b5)
+* This allows elevation to root without retyping a password if the current user is in the wheel group and is a common configuration.
+```
+sudo vi /etc/sudoers
+```
+
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/595a5495-8821-4aad-85ab-8753638ded45)
+* With both the passphrase cached and the configuration files edited, the login process is secure and fast 
+
+***
+
+**_PSSH Automating Commands_**
+
+```
+vi hosts.txt
+
+content:
+clone2
+clone3
+```
+* First, make a hosts.txt file that the hostnames of the machines you want to iterate through on separate lines. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/45d124c7-6f27-4255-8590-f414d1d44f2e)
+* In order to run multiple systems at once, you need to use PSSH and call upon the text file of hostnames using the `-h` flag. 
+* The full PSSH command syntax is: `pssh -h filename.txt comanndtorun
+  - you can also use an `-i` flag to get inline output 
+
+***
+
+**_Ansible_**
+
+Install Ansible: 
+```
+sudo yum install ansible
+```
+
+Check Connectivity: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d1a59ec8-5fe9-45a4-bb39-6cedd127d843)
+
+```
+ansible all -i hosts.txt -m ping 
+```
+
+***
+
+_**Ansible and sudo**_
