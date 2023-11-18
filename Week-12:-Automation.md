@@ -127,3 +127,5 @@ ansible all -i hosts.txt -m ping
 ***
 
 _**Ansible and sudo**_
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c400c002-59c8-464b-abd9-5f79dbb042d5)
