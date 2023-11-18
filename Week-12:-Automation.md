@@ -33,6 +33,36 @@ _**Testing Connectivity Using SSH**_
 **_Setting up PSSH_**
 
 On Clone 1: 
-* `sudo yum install epel-release`
-* `sudo yum install pssh`
+```
+sudo yum install epel-release`
+sudo yum install pssh`
+```
+
+Creating an RSA public and private key-pair, with the private key protected by a passphrase using the default key names id_rsa.pub and id_rsa: 
+```
+ssh-keygen
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d733f22f-a793-474c-b15f-7c1433ee5abb)
+* Check for that creation
+```
+ls -l .ssh/
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/64bdfae1-5e72-4866-8ada-4a9ddf514742)
+* Push the public component of this keypair (id_rsa.pub) to our accounts on clone2 and clone3 (clone 2 shown above). 
+```
+ssh-copy-id savannah@clone2
+```
+
+Log Into Clone 2 via Clone 1 with the passphrase/private key: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/3af63d20-9778-4e7c-ac92-e5666a303996)
+
+
+When a public key is copied via ssh-copy-id, it shows up on the remote system as `cat .ssh/authorized_keys`
+
+***
+
+**_ssh-agent_**
 
