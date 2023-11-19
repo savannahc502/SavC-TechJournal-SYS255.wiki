@@ -129,3 +129,22 @@ ansible all -i hosts.txt -m ping
 _**Ansible and sudo**_
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c400c002-59c8-464b-abd9-5f79dbb042d5)
+* "The /etc/passwd file is readable by everyone and the /etc/shadow file (which contains hashed passwords) is only readable by root.  
+* Notice the success on tailing the /etc/passwd file and subsequent failure on /etc/shadow.  
+* This is resolved by telling Ansible that the user associated with the ssh public key at the other end of the connection is a sudoer user (-b)."
+
+Resources: 
+* https://docs.ansible.com/ansible/2.8/reference_appendices/YAMLSyntax.html
+
+***
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/28ae5541-0fbe-4161-b634-0c7f25f8c504)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d61de7f7-a325-449a-a330-1461499782ac)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4617b47e-f1be-4c91-ab00-43f49920abb6)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e3387f7b-0f26-4a8d-af97-3cf3fc8e2474)
+
+***
+
