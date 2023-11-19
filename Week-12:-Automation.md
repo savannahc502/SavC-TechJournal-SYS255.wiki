@@ -163,8 +163,6 @@ Resources:
 
 ***
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/342f3ea7-1535-4ba7-a4c5-2014c0a3538f)
-
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/65d2085f-1fd2-46e2-872d-b567f9dc253b)
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/63d0a287-610a-413f-89b4-9cc5435e5926)
