@@ -1,3 +1,7 @@
+Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.
+
+***
+
 Exploring advanced Desktop virtualization concepts while exploring how systems administration can be conducted at scale using automation tools such as Ansible. There are three new Linux VMs, where one will be used to control the other two through various means.
 
 ***
@@ -139,12 +143,23 @@ Resources:
 ***
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/28ae5541-0fbe-4161-b634-0c7f25f8c504)
+* First, I had to edit the default ansible hosts file /etc/ansible/hosts to include my testers group. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/d61de7f7-a325-449a-a330-1461499782ac)
+* I then had to create a yml file to be run by ansible. 
+* ansible uses a naming convention that names a set of tasks that hold commands and command specifications, as pictured above. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/4617b47e-f1be-4c91-ab00-43f49920abb6)
+* The contents of the .yml are shown above using the cat command. I then ran the .yml with the playbook command, and the Play Recap shows that the firewall changes were a success (the firewall list command is below). 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e3387f7b-0f26-4a8d-af97-3cf3fc8e2474)
+
+To confirm that the changes were made, I ran the specified command from the lab to show that port 49152/tcp was opened on clone2 and clone3. 
+
+Resources: 
+* https://docs.ansible.com/ansible/2.8/reference_appendices/YAMLSyntax.html
+* Consulted with Jess Hansard, a student at UVM
+
 
 ***
 
@@ -153,4 +168,8 @@ Resources:
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/65d2085f-1fd2-46e2-872d-b567f9dc253b)
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/63d0a287-610a-413f-89b4-9cc5435e5926)
+
+After adding the provided ansible playbook and my own index.html file to the ~/nginx directory and adjusting/configuring them to the specifications of the lab, I ran the playbook against the hosts.txt file. The Play Recap shows the success of all of the tasks on both clone2 and clone3. I also used the curl command on clone2 and clone3 to display the content on index.html, which showed the successful echo command. 
+
+I had to troubleshoot this part of the lab for a while since I placed the index.html file in the incorrect directory. That is why some of the tasks show “ok” instead of “changed,” since I test ran the playbook multiple times. 
 
