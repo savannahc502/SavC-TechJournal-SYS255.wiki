@@ -54,6 +54,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 ## [[Week 12: Automation]]
 
+## [[Final Project: LEMP Stack and Automation]]
+
 ***
 # Useful Links: 
 
