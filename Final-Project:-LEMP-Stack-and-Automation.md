@@ -14,4 +14,4 @@ localhost ansible_connection=local
 *** 
 LEMP Ansible Playbook Remote: [lempinstallremote.yml](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/lempinstallremote.yml)
 * Requires your desired targets to be added to `sudo vi /etc/ansible/hosts` 
-* * Run the playbook as `sudo ansible-playbook lempinstallremote.yml`
+* * Run the playbook as `sudo ansible-playbook lempinstallremote.yml -i (targets file)`
