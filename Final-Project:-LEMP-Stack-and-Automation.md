@@ -3,10 +3,14 @@ Bash Script to Automate Installing Ansible: [ansibleinstall.sh](https://github.c
 * Run the script as `./ansibleinstall.sh`
 
 ***
-LEMP Ansible Playbook: [lempinstall.yml](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/lempinstall.yml)
+LEMP Ansible Playbook Local: [lempinstalllocal.yml](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/lempinstalllocal.yml)
 * Requires the following to be added to `sudo vi /etc/ansible/hosts`: 
 ```
 [targets] 
 localhost ansible_connection=local
 ```
 * Run the playbook as `sudo ansible-playbook lempinstall.yml`
+
+*** 
+LEMP Ansible Playbook Remote: [lempinstallremote.yml]()
+* Requires your desired targets to be added to `sudo vi /etc/ansible/hosts`: 
