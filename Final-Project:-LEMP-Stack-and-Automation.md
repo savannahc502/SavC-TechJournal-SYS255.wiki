@@ -7,7 +7,11 @@ Bash Script to Automate Installing Ansible: [ansibleinstall.sh](https://github.c
 
 ***
 LEMP Ansible Playbook Local: [lempinstalllocal.yml](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/lempinstalllocal.yml)
-* Requires the following to be added to `sudo vi /etc/ansible/hosts`: 
+* May have syntax errors, and may not work on remote machines
+LEMP Ansible Playbook Final Local: [lemp_local_install_final](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/final_lemp_local_install.yml)
+* May not work on remote machines due to manipulation of file systems
+
+Both require the following to be added to `sudo vi /etc/ansible/hosts`: 
 ```
 [targets] 
 localhost ansible_connection=local
