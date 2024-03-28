@@ -40,7 +40,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 04: DHCP and PuTTY]]
 
 ***
-## [[Week 5: ADDS and Group Policy]]
+# Week 5: ADDS and Group Policy
 
 [[SYS-255 Assessment Prep]]
 
@@ -48,8 +48,10 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[Lab 05: ADDS and Group Policy]]
 
-## [[Week 7: Server Core and File Services]]
+***
+# [[Week 7: Server Core and File Services]]
 
+***
 ## [[Week 8: Apache Web Server]]
 
 [[SYS-255 Apache Logging Assignment]]
