@@ -8,6 +8,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[Lab 01: Environment Setup]]
 
+***
 # Week 2: ADDS (Active Directory Domain Services)
 
 [[SYS-255 ADDS Class Notes 9/5/23]]
@@ -16,6 +17,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[Lab 02: Server 2019, ADDS and DNS]]
 
+***
 # Week 3: Linux
 
 [[SYS-255 Linux Class Notes 9/12/23]]
@@ -24,6 +26,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[Lab 03: Linux and DHCP]]
 
+***
 # Week 4: DHCP
 
 [[SYS-255 DHCP Notes 9/19/23]]
@@ -36,6 +39,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[Lab 04: DHCP and PuTTY]]
 
+***
 ## [[Week 5: ADDS and Group Policy]]
 
 [[SYS-255 Assessment Prep]]
