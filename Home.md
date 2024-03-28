@@ -49,15 +49,16 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 05: ADDS and Group Policy]]
 
 ***
-# [[Week 7: Server Core and File Services]]
+# Week 7: Server Core and File Services
 
 [[Lab 07: Server Core and File Services]]
 
 ***
-## [[Week 8: Apache Web Server]]
+# [[Week 8: Apache Web Server]]
 
 [[SYS-255 Apache Logging Assignment]]
 
+***
 ## [[Week 9: Bash & DHCP Windows]] 
 
 [[SYS 255 Class Notes and Bash Research 10.24.23]]
