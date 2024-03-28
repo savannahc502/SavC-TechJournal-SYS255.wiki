@@ -1,8 +1,6 @@
 # SYS-255 Welcome
 Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes from Champlain College's SYS-255 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
 
-`Headers Link to the Main Labs of the Week`
-
 ***
 # Week 1: Virtual Firewall and Workstation Configuration
 
@@ -10,7 +8,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[Lab 01: Environment Setup]]
 
-## [[Week 2: ADDS (Active Directory Domain Services)]]
+# Week 2: ADDS (Active Directory Domain Services)
 
 [[SYS-255 ADDS Class Notes 9/5/23]]
 
