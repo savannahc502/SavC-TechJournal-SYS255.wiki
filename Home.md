@@ -80,11 +80,11 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 11: Linux Lab]]
 
 ***
-# [[Week 12: Automation]]
+# Week 12: Automation
 
 [[Lab 12: Automation and Ansible]]
 
 ***
-## [[Final Project: LEMP Stack and Automation]]
+# [[Final Project: LEMP Stack and Automation]]
 
 ***
