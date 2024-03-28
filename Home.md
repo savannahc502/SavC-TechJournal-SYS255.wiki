@@ -70,12 +70,12 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 09: Bash Scirpting Pre-Lab]]
 
 ***
-# [[Week 10: PowerShell]]
+# Week 10: PowerShell
 
 [[Lab 10: PowerShell Lab]]
 
 ***
-## [[Week 11: Linux]]
+# [[Week 11: Linux]]
 
 ## [[Week 12: Automation]]
 
