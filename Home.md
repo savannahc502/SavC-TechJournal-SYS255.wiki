@@ -72,6 +72,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 ***
 # [[Week 10: PowerShell]]
 
+[[Lab 10: PowerShell Lab]]
+
 ***
 ## [[Week 11: Linux]]
 
