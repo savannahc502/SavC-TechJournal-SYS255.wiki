@@ -61,7 +61,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 08: Apache Web Server]]
 
 ***
-# [[Week 9: Bash & DHCP Windows]] 
+# Week 9: Bash & DHCP Windows
 
 [[SYS 255 Class Notes and Bash Research 10.24.23]]
 
@@ -70,8 +70,9 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 09: Bash Scirpting Pre-Lab]]
 
 ***
-## [[Week 10: PowerShell]]
+# [[Week 10: PowerShell]]
 
+***
 ## [[Week 11: Linux]]
 
 ## [[Week 12: Automation]]
