@@ -75,16 +75,14 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 10: PowerShell Lab]]
 
 ***
-# [[Week 11: Linux]]
+# Week 11: Linux
 
 [[Lab 11: Linux Lab]]
 
 ***
-## [[Week 12: Automation]]
+# [[Week 12: Automation]]
 
+***
 ## [[Final Project: LEMP Stack and Automation]]
 
 ***
-# Useful Links: 
-
-* https://cybersecurityguide.org/
