@@ -54,19 +54,20 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[Lab 07: Server Core and File Services]]
 
 ***
-# [[Week 8: Apache Web Server]]
+# Week 8: Apache Web Server
 
 [[SYS-255 Apache Logging Assignment]]
 
 [[Lab 08: Apache Web Server]]
 
 ***
-## [[Week 9: Bash & DHCP Windows]] 
+# [[Week 9: Bash & DHCP Windows]] 
 
 [[SYS 255 Class Notes and Bash Research 10.24.23]]
 
 [[SYS 255 Configuring Windows DHCP]]
 
+***
 ## [[Week 10: PowerShell]]
 
 ## [[Week 11: Linux]]
