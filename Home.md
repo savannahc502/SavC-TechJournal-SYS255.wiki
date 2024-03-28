@@ -58,6 +58,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[SYS-255 Apache Logging Assignment]]
 
+[[Lab 08: Apache Web Server]]
+
 ***
 ## [[Week 9: Bash & DHCP Windows]] 
 
