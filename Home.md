@@ -24,7 +24,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[Lab 03: Linux and DHCP]]
 
-## [[Week 4: DHCP]]
+# Week 4: DHCP
 
 [[SYS-255 DHCP Notes 9/19/23]]
 
@@ -33,6 +33,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 [[SYS-255 Securing SSH Lab]]
 
 [[SYS-255 Linux File Permissions]]
+
+[[Lab 04: DHCP and PuTTY]]
 
 ## [[Week 5: ADDS and Group Policy]]
 
