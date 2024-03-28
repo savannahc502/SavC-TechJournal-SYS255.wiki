@@ -16,6 +16,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 
 [[DNS Assignment Notes]]
 
+[[Lab 02: Server 2019, ADDS and DNS]]
+
 ## [[Week 3: Linux]]
 
 [[SYS-255 Linux Class Notes 9/12/23]]
