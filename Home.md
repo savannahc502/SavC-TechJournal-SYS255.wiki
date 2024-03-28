@@ -4,7 +4,7 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 `Headers Link to the Main Labs of the Week`
 
 ***
-## [[Week 1: Virutal Firewall and Workstation Configuration]]
+# Week 1: Virtual Firewall and Workstation Configuration
 
 [[DNS Overview Notes]]
 
