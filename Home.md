@@ -51,6 +51,8 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 ***
 # [[Week 7: Server Core and File Services]]
 
+[[Lab 07: Server Core and File Services]]
+
 ***
 ## [[Week 8: Apache Web Server]]
 
