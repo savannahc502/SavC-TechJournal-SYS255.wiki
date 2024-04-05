@@ -114,3 +114,17 @@ sudo chown -R admin.wheel /usr/share/nginx/html
 
 ***
 # Build Documentation: Automated LEMP Stack Installation 
+
+Ansible Installation: 
+```
+yum update
+yum install epel-release
+sudo yum install ansible
+```
+* Automated bash script for [ansible installation](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/ansibleinstall.sh)
+* Make this file executable by running chmod +x ansibleinstall.sh
+  - Save the script as ansibleinstall.sh and run the script as ./ansibleinstall.sh
+
+Ansible Script for LEMP Stack Installation
+* [The Final Script GitHub Link](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/final_lemp_local_install.yml)
+* [The GitHub Raw Data Link](https://raw.githubusercontent.com/savannahc502/SavC-TechJournal-SYS255/main/final_lemp_local_install.yml) that should be used with the wget command
