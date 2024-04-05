@@ -66,13 +66,13 @@ sudo systemctl enable nginx
 ```
 
 LEMP Install MariaDB MySQL
-***
+```
 sudo yum install mariadb-server mariadb
 sudo systemctl start mariadb
 sudo systemctl enable mariadb
 sudo mysql_secure_installation
    # Set root password and enter for default values
-***
+```
 
 LEMP Install PHP
 ```
