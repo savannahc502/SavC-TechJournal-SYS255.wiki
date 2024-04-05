@@ -127,4 +127,12 @@ sudo yum install ansible
 
 Ansible Script for LEMP Stack Installation
 * [The Final Script GitHub Link](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/final_lemp_local_install.yml)
-* [The GitHub Raw Data Link](https://raw.githubusercontent.com/savannahc502/SavC-TechJournal-SYS255/main/final_lemp_local_install.yml) that should be used with the wget command
+* [The GitHub Raw Data Link](https://raw.githubusercontent.com/savannahc502/SavC-TechJournal-SYS255/main/final_lemp_local_install.yml) > should be used with the wget command
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/e44e073d-9d5e-465e-9e80-833f6846ee8a)
+* This script is meant to be run after editing the Ansible hosts default file using the command `sudo vi /etc/ansible/hosts` and adding the above
+
+Once the playbook is downloaded and the file configured correctly, you can run the playbook with the command sudo ansible-playbook filename.yml. 
+
+NOTE: If you wanted to run this playbook against a remote machine from the machine you are ssh’d into (say running the LEMP stack installation on 100 machines at once), you would need to specify the hostnames accordingly in the ansible hosts file.
+
