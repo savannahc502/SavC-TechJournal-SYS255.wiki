@@ -1,4 +1,6 @@
-Use the wget command to get the raw files of these onto the desired machine
+# Code Instructions and Tips 
+
+Use the wget command to get the raw files of these onto the desired machine. 
 
 ***
 Bash Script to Automate Installing Ansible: [ansibleinstall.sh](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/ansibleinstall.sh)
