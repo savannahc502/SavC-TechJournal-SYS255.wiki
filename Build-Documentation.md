@@ -136,3 +136,180 @@ Once the playbook is downloaded and the file configured correctly, you can run t
 
 NOTE: If you wanted to run this playbook against a remote machine from the machine you are ssh’d into (say running the LEMP stack installation on 100 machines at once), you would need to specify the hostnames accordingly in the ansible hosts file.
 
+Please see [Code Instructions and Tips](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Code-Instructions-and-Tips) for final steps you have to complete after running the Ansible script. 
+
+***
+# Build Documentation: Web Application Scripting
+
+Procedure:
+* Enter the WKS, workstation, virtual machine, and start-up PowerShell
+* Ssh into admin@bobhaters and use the admin password to enter
+* Cd into /usr/share/nginx/html/ to enter the right directory.
+* Vi main.php to create a new file in the directory and enter the file 
+* Exit the file and open Notepad to start coding. After it is completed, the contents of Notepad will be pasted into the recently created main.php file. 
+
+
+Start the code to establish the type of the file and to avoid errors
+```
+<!DOCTYPE html>
+```
+
+Include HTML and head underneath to establish the start of the HTML code and include a header for the website
+```
+<html>
+<head>
+```
+
+To include a title that will be shown at the tab of the website. close the command the </ > needs to be included to avoid errors.
+```
+<title> Welcome to BobHater Group </title> 
+```
+
+To change the appearance of the website, include the following information. The first section focuses on the appearance of the body, specifically header 2 (h2) text, where it changes the font to Verdana, makes it centered, and changes the color of the text to SlateBlue.
+```
+<style>
+       body {
+           background-color: LightGray;
+        }
+        h2 {
+            font-family: Verdana;
+            text-align: center;
+            color: SlateBlue;
+        } 
+```
+
+The second half is for the paragraph (p) text, where it changes the font to Courier, makes
+it centered, and changes the color of the text to gray. Close the style and head functions as well to avoid errors.
+```
+p {
+            font-family: Courier;
+            text-align: center;
+            background-color: Gray;
+            border: 2px solid black;
+        } 
+    </style>
+</head>
+```
+
+***
+Now that the style of the text has been established, it is time to write the text. Establish the body first and then header 2, (h2) and include the text below. Make sure to close h2 barackers to avoid errors.
+```
+<body>
+    <h2>
+        This is a website dedicated to all of the Bob Haters.
+    </h2>
+```
+
+Create the paragraph including the text, and remember to close the brackets to avoid errors.
+```
+   <p>
+        Throughout SYS255 history, the Bobs have taken advantage of our generous service. We have helped the Bobs, giving them access to stuff, and making sure they could log in to their accounts. But once we denied them access to Alice's management files, Bob turned against us. He stole our DCHP server and ran away with it.";
+    </p>
+```
+
+Create another paragraph below. It will separate the large paragraphs above with the new text being implemented, making it easier to read.
+```
+<p>
+        Now, we dedicate this website to the ones who have suffered at the hands of EVIL BOB.
+    </p>
+```
+
+***
+
+Exit Notepad and enter into Powershell. Use the command `curl https://images.lbc.co.uk/images/250732?crop=16_9&width=660&relax=1&format=webp&signature=JfpH-D0ZovooYaP10gZvSlEWm6Y` This will download the file into the Cent02 7 Linux machine as saved files on the Workstation Virtual Machine will not work due to being virtually connected into CentOS. 
+
+Enter back into Notepad and add the following command. This will display a photo on the website. The style allows the image to be centered and creates a black border.
+```
+   <p style="text-align: center; border: 2px solid black;">
+        <img
+src="https://images.lbc.co.uk/images/250732?crop=16_9&width=660&relax=1&format=webp&signature=JfpH-D0ZovooYaP10gZvSlEWm6Y" >
+    </p>
+```
+
+Create another paragraph and enter the text inside. Remember to close the paragraph to avoid errors.
+```
+<p>
+        In order to keep track of Bob's crimes, we keep the date below. It will stay here and change until Bob is finally punished for his crimes. Then the date will stop at the exact time when Bob went to jail";
+    </p>
+```
+
+The code below is another paragraph, but PHP code is included. PHP code allows updated and real-time data through year, month, and day and shows the day of the week. For example, 2023/12/8 and Friday. 
+```
+   <p>
+        today's date is <b><?php echo date('Y/m/d'); ?></b> and it's a <b><?php echo date('l'); ?></b> today.
+    </p>
+```
+
+Add another paragraph with the text below. Do not forget to close the brackets with </p> to avoid errors.
+```
+   <p>
+        If you have a story about a time when you confronted Bob and his awful schemes, please let us know below.
+    </p>
+```
+
+***
+The next lines of code will be using PHP. This section allows users on the website to include their input in the designated sections. The PHP code allows access to a new php file called process_form.php. This code also creates two bars that allow users to type into and then create a submit button at the bottom.
+```
+   </p>
+    <?php
+    <form action="process_form.php" method="post">
+        <label for="write">Enter a time when Bob has been a pain in your life:</label><br>
+        <input type="text" id="write" name="write"><br>
+        <label for="name">Please enter your name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    ?>
+```
+
+End the Notepad file by closing the body and HTML brackets. 
+```
+</body>
+</html>
+```
+
+***
+* Copy all of the code from Notepad, enter the main.py file,  type i to make the file insert items, and paste the code into the PHP file. Use the ESC button to exit out of insert mode, then type :wq to write and quit the file
+* Type vi process_form.php to create a new PHP file. 
+* Enter a fresh Notepad to start typing code
+* Begin the HTML by addressing the doctype a d by adding HTML and head brackets.
+```
+<html>
+<head>
+```
+
+Create a title that displays at the tab of the website. Do not forget to close the brackets to avoid errors.
+```
+<title>Thank You</title>
+```
+
+Include the following code, as it will change the style of the body text. The background is changed to LightGray, the font for header two is changed to Verdana, and the font for the paragraph is changed to Courier. Close the head bracket at the bottom of this section.
+```
+   <style>
+        body {
+            background-color: LightGray;
+        }
+        <link>h2</link> {
+            font-family: Verdana;
+        }
+        <link>p</link> {
+            font-family: Courier;
+        }
+    </style>
+</head>
+```
+
+
+Create the body and header 2, along with two paragraphs. The paragraphs will include PHP, as it uses data from the previous main.php file. End the file by closing the body and HTML brackets.
+```
+<body>
+    <h2>Thank You</h2>
+    <p>Thank you, <?php echo $_POST['name']; ?>, for sharing your story:</p>
+    <p><?php echo $_POST['write']; ?></p>
+</body>
+</html>
+```
+
+* Copy all of the code from Notepad, enter the process_form.py file,  type i to make the file insert items, and paste the code into the PHP file. Use the ESC button to exit out of insert mode, then type :wq to write and quit the file
+* Cat both main.py and process_form.py to check the code for any errors. Cat allows the files to be read without calling any functions inside.
+* Enter Google Chrome and locate the top bar. Type in, http://10.0.5.16/main.py  to enter the website. 
