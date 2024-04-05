@@ -24,5 +24,5 @@ This is a complete outline of all of the steps Lily and I took to build this pro
 
 ***
 # [[Reflection]]
-Lily and I write about the pros and cons of this project, and the difficulties we faced. Additonally, this page lists our references. 
+Lily and I write about the pros and cons of this project, and the difficulties we faced. Additionally, this page lists our references. 
 
