@@ -18,6 +18,13 @@ Savannah Ciak and Lily Pouliot worked together to create a basic web application
 ***
 
 # [[Code Instructions and Tips]]
+Instructions on how to use the code implemented in this project. Know that this was a project for class and was one of my first attempts at writing an Ansible script, thus this is best utilized for academics rather than production. 
 
+***
 # [[Build Documentation]]
+This is a complete outline of all of the steps Lily and I took to build this project, including commands and network setup. 
+
+***
+# [[Reflection]]
+Lily and I write about the pros and cons of this project, and the difficulties we faced. 
 
