@@ -1,8 +1,6 @@
 # Introduction 
 See the [READ.ME](https://github.com/savannahc502/SavC-TechJournal-SYS255) file on the code page for the same introduction material as below, and for the code utilized in this project. 
 
-# SavC-TechJournal-SYS255
-
 ***Introduction***
 
 Savannah Ciak and Lily Pouliot worked together to create a basic web application on a CentOS 7 virtual Linux Machine using PHP, MariaDB MySQL, and Nginx. Typically this setup would be called a LAMP stack (Linux, Apache, MySQL, PHP). This build documents a similar setup called a LEMP stack, where Ngnix is used as a replacement for Apache. After Savannah and Lily successfully deployed the LEMP stack, Savannah began to create a Bash script and Ansible playbook to automate most of the installation and Lily began to investigate the possibilities of PHP scripting. 
