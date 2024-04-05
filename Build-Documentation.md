@@ -11,7 +11,7 @@ This section of the documentation will walk through how to create a LEMP stack o
 * Anything italicized in this section is something you should run as a command. 
 * Some of the documentation may have to change for you build depending on hostnames, domain names, and IP addresses 
 
-
+***
 ***Setting up the CentOS Virtual Machine:***
 * Take a snapshot of the virtual machine before proceeding with the Lab. 
 * Connect the network adapter to your LAN
@@ -33,7 +33,84 @@ This section of the documentation will walk through how to create a LEMP stack o
   * `passwd admin`
   * `usermod -aG wheel admin`
 * Setup a DNS Record for Foward and Reverse Lookup of the New Machine
-  - Follow the steps in the procedure section of [Lab-02](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29#procedure-of-lab-02--server-2019-adds-and-dns) under "DNS and DNS Record Setup" and create the new host for the Foward Lookup Zone (remember to check off PTR as well). This is being done on the AD/DNS device.
+  - Follow the steps in the procedure section of [Lab-02](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Lab-02%3A-Server-2019%2C-ADDS-and-DNS) under "DNS and DNS Record Setup" and create the new host for the Foward Lookup Zone (remember to check off PTR as well). This is being done on the AD/DNS device.
 * Secure SSH by disabling remote root login [SSH Login Lab](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Securing-SSH-Lab)
 
+***Time to SSH into the CenetOS using PowerShell and the Named User***
+ssh admin@bobhaters
 
+*** 
+
+LEMP Nginx Installation and Updating: 
+```
+sudo yum update
+sudo yum install epel-release
+sudo yum install nginx
+```
+
+
+LEMP Firewall Permissions: 
+```
+sudo firewall-cmd –add-port=80/tcp –permanent
+sudo firewall-cmd –add-port=443/tcp –permanent
+sudo firewall-cmd --permanent --zone=public --add-service=http
+sudo firewall-cmd --permanent --zone=public --add-service=https
+sudo firewall-cmd --reload
+```
+
+LEMP Nginx Start and Enabling:
+```
+sudo systemctl start nginx
+sudo systemctl enable nginx
+   # Spot check in browser by going to http://10.0.5.16/
+```
+
+LEMP Install MariaDB MySQL
+***
+sudo yum install mariadb-server mariadb
+sudo systemctl start mariadb
+sudo systemctl enable mariadb
+sudo mysql_secure_installation
+   # Set root password and enter for default values
+***
+
+LEMP Install PHP
+```
+sudo yum install epel-release
+sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+sudo yum-config-manager --enable remi-php74
+sudo systemctl start php-fpm
+sudo systemctl enable php-fpm
+sudo yum install php php-mysqlnd php-fpm
+```
+
+LEMP Configuration Files 
+```
+sudo vi /etc/php-fpm.d/www.conf
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/471339b5-ff81-454d-ba54-c088ca13726f)
+* change apache to nginx
+* In the same file, change the listen directive to /var/run/php-fpm/php-fpm.sock;
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/0a073beb-3a58-4d56-9159-b1a1a42f7da4)
+* In the same file, change the listen.owner and listen.group to nginx, uncomment them, and uncomment listen.mode.
+
+LEMP Configuring Nginx to Process PHP Pages 
+```
+sudo vi /etc/nginx/conf.d/default.conf
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS255/assets/113316987/c3c8a321-f308-4f89-b22d-29a55a3f7640)
+
+LEMP Testing the Configuration and the LEMP Stack
+```
+sudo nginx -t
+   # Should receive an okay message. If not, check the previous configuration files, 
+sudo systemctl restart nginx
+sudo chown -R admin.wheel /usr/share/nginx/html
+   # Now you can make php files in /usr/share/nginx/html/ directory and navigate to those pages in a web browser. 
+```
+
+***
+# Build Documentation: Automated LEMP Stack Installation 
