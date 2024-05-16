@@ -2,8 +2,11 @@
 Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes from Champlain College's SYS-255 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
 
 ***
-# [[Final Project: LEMP Stack and Automation]]
+# Highlights 
 
+[[Final Project: LEMP Stack and Automation]]
+
+***
 # Week 1: Virtual Firewall and Workstation Configuration
 
 [[DNS Overview Notes]]
