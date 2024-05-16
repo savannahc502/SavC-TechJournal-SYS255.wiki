@@ -4,7 +4,6 @@ Welcome to the SavC-TechJournal-SYS255 wiki! This chronicles my labs and notes f
 ***
 # [[Final Project: LEMP Stack and Automation]]
 
-***
 # Week 1: Virtual Firewall and Workstation Configuration
 
 [[DNS Overview Notes]]
